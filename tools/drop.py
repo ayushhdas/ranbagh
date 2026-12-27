@@ -22,7 +22,7 @@ if __name__=='__main__':
         print({k:round(v/1e6,2) for k,v in T.items()},round(sum(T.values())/1e6,2),'MB')
     else:
         for f in files(OUT): assert os.path.exists(SITE+'/'+f),f;shutil.copyfile(f'{OUT}/{f}',SITE+'/'+f)
-        L=files(SITE);z='/home/user/ranbagh-drop.zip'
+        L=files(SITE);z=os.environ.get('ZIP_OUT','/home/user/ranbagh-drop.zip')
         if os.path.exists(z): os.remove(z)
         with zipfile.ZipFile(z,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as Z:
             for f in L: Z.write(SITE+'/'+f,f)

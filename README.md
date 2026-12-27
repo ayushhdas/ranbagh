@@ -17,11 +17,11 @@
 </p>
 
 <p align="center">
-  <a href="https://ayushhdas.github.io/ranbagh/"><strong>▶ Play now on GitHub Pages</strong></a>
+  <a href="https://ranbagh.ranbaghstudio.workers.dev/"><strong>▶ Play now on workers.dev</strong></a> (packed build, ~110 MB first load)
   &nbsp;·&nbsp;
-  <a href="https://ranbagh.ranbaghstudio.workers.dev/">Play on workers.dev</a>
+  <a href="https://ayushhdas.github.io/ranbagh/">GitHub Pages mirror</a> (uncompressed, ~170 MB)
   &nbsp;·&nbsp;
-  <a href="https://github.com/ayushhdas/ranbagh/releases/latest">Download the latest build</a>
+  <a href="https://github.com/ayushhdas/ranbagh/releases/latest">Download the latest build (.zip, 106 MB)</a>
 </p>
 
 <p align="center">

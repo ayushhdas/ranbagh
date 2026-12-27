@@ -1,0 +1,10 @@
+# Cloudflare Workers Static Assets deploy of the packed build.
+# The site folder .cache/site is produced by `npm run zip` (tools/drop.py packs
+# public/ into it). Live at https://ranbagh.ranbaghstudio.workers.dev/
+# Deployed by .github/workflows/workers.yml on release; see SHIPPING.md.
+name = "ranbagh"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+[assets]
+directory = ".cache/site"

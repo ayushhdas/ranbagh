@@ -74,9 +74,14 @@ on every push to `main`. The full suites above still run locally before a releas
    md5sum /tmp/ghverify/ranbagh-drop.zip   # must equal the local zip md5
    ```
 
-5. Upload `ranbagh-drop.zip` to the existing host (workers.dev) and confirm the game's start
-   screen shows the new build tag. (Auto-deploy via Actions + a Cloudflare secret is a future
-   step — not set up yet; see TODO below.)
+5. Deploy to workers.dev. Publishing the release triggers `.github/workflows/workers.yml`:
+   it re-runs `npm run zip` (packing into `.cache/site`) and deploys with Wrangler
+   (`wrangler.toml`, Workers Static Assets). It needs two repo secrets — create an API token
+   in the Cloudflare dashboard (**Workers Scripts: Edit** on the account) and set
+   `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID` under GitHub repo **Settings → Secrets →
+   Actions**. Until those exist the workflow fails at the deploy step (pack still validates).
+   Manual fallback: `npm run zip` locally, then `npx wrangler deploy` with the same credentials.
+   Either way, confirm the game's start screen — Settings → build line — shows the new build.
 
 ### Auth notes (agent sandbox)
 
@@ -130,5 +135,20 @@ on every push to `main`. The full suites above still run locally before a releas
 
 ## TODO (not set up yet)
 
-- Auto-deploy: GitHub Actions job on release → deploy the bundle to workers.dev
-  (needs a Cloudflare API token stored as a repo secret, and the pack step in CI).
+- workers.dev auto-deploy: `.github/workflows/workers.yml` + `wrangler.toml` are in place
+  (release → pack → Wrangler). Remaining: add the `CLOUDFLARE_API_TOKEN` /
+  `CLOUDFLARE_ACCOUNT_ID` repo secrets (see step 5 above), then the next release deploys itself.
+
+## Texture audit (`public/t`, 2026-12-27)
+
+121 files, ~120 MB: 112 `.astx` (119 MB) + 9 tiny `face_*.webp` portraits (~3 KB each).
+- Largest single file `light.astx` 9.96 MB (the only 4096² texture — the lightmap atlas;
+  justified). Next: `ground_a.astx` 8.4 MB, `camp.astx` 6.9 MB. Everything else ≤5 MB, so
+  the packed site fits Workers Static Assets limits (25 MiB/file) with room to spare.
+- No duplicate content: md5-checked every same-size group (leaf sets, people sets, `_imp`
+  impostors, animal `_n` normals) — all distinct.
+- No dead files: every texture resolves through dynamic loads — animals `a_<kind>` from the
+  species table (15 kinds), trees/shrubs `<name>_leaf/_bark/_barkn/_imp/_impn` from
+  `TREES`/`SHRUBS` in `src/world.ts`, people `p_<id>` + `face_<id>.webp` from the guest tables.
+- Split: environment 59.6 MB, people 33.3 MB, other (jeep/tiger/rocks) 20.4 MB, animals 12.2 MB.
+  If size ever matters, the people set is the first place to look — not dead weight, just big.

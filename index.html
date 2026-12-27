@@ -1,5 +1,16 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>Ranbagh</title><link rel="icon" href="g/icon.webp" type="image/webp">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<meta name="mobile-web-app-capable" content="yes"><meta name="theme-color" content="#14130f"><link rel="stylesheet" href="/src/ui.css"><script data-goatcounter="https://ranbagh.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head>
-<body><canvas id="c"></canvas><div id="ui"></div><script type="module" src="/src/main.ts"></script></body></html>
+<meta name="mobile-web-app-capable" content="yes"><meta name="theme-color" content="#14130f">
+<meta name="description" content="Ranbagh — a little safari company in a 1,024-metre Indian forest, right in your browser. One camp. One jeep. One tigress.">
+<meta property="og:type" content="website"><meta property="og:title" content="Ranbagh — a tiger safari in your browser">
+<meta property="og:description" content="Drive the jeep at dawn, read the tracks, photograph the tigress without spooking her — and get everyone back by dark. Free in your browser.">
+<meta property="og:image" content="https://ayushhdas.github.io/ranbagh/g/icon.webp"><meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/src/ui.css"><script data-goatcounter="https://ranbagh.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>/* static splash: visible before/without JS, replaced by the game's own loader (#ui) the moment the module runs */
+#ui .load{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:7vh 7vw;background:linear-gradient(180deg,rgba(20,19,15,.05),rgba(20,19,15,.12) 45%,rgba(20,19,15,.86));color:#f3ecdc;font-family:"Segoe UI",Roboto,"Noto Sans",system-ui,sans-serif}
+#ui .load h1{font-size:52px;font-weight:600;letter-spacing:.01em}
+#ui .load .lt{font-size:16px;opacity:.9}
+#ui .load .bar{height:5px;border-radius:3px;background:rgba(243,236,220,.18);overflow:hidden;margin-top:14px;max-width:560px}
+#ui .load .bar i{display:block;height:100%;background:#e2a951;border-radius:3px}</style></head>
+<body><canvas id="c"></canvas><div id="ui"><div class="load"><img src="g/icon.webp" alt="" width="72" height="72" style="border-radius:16px;margin-bottom:12px"><h1>Ranbagh</h1><p class="lt">Loading the forest…</p><p style="opacity:.75;font-size:13px;margin-top:6px;max-width:560px">The world is about 170 MB here (about 107 MB on the packed workers.dev build). If this never changes, the browser needs JavaScript and WebGL 2.</p><div class="bar"><i style="width:4%"></i></div></div></div><script type="module" src="/src/main.ts"></script></body></html>

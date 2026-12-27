@@ -1,0 +1,37 @@
+name: Deploy packed build to workers.dev
+
+# On release: pack the site (.cache/site via `npm run zip`) and deploy it to
+# Cloudflare Workers Static Assets (wrangler.toml). The Pages workflow stays
+# the uncompressed mirror; this one ships the packed, primary build.
+#
+# Needs repo secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID
+# (see SHIPPING.md). Until they exist the deploy step fails — the pack steps
+# still run and validate the build.
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Pack the site into .cache/site
+        run: npm run zip
+        env:
+          ZIP_OUT: ${{ github.workspace }}/.cache/ranbagh-drop.zip
+      - uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
