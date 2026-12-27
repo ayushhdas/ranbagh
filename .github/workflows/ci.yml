@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: node --check tools/cismoke.mjs
+      - run: npm run build
+
+  smoke:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      # tools/browser.mjs finds Chromium under $PLAYWRIGHT_BROWSERS_PATH as
+      # chromium-<n>/chrome-linux64/chrome — point it at the runner's Chrome.
+      PLAYWRIGHT_BROWSERS_PATH: ${{ github.workspace }}/.browsers
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Point the probe launcher at the runner Chrome
+        run: |
+          mkdir -p "$PLAYWRIGHT_BROWSERS_PATH/chromium-9999/chrome-linux64"
+          ln -s "$(command -v google-chrome-stable || command -v google-chrome)" "$PLAYWRIGHT_BROWSERS_PATH/chromium-9999/chrome-linux64/chrome"
+          (google-chrome --version || google-chrome-stable --version)
+      - run: node tools/cismoke.mjs
