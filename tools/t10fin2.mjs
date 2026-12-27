@@ -1,0 +1,44 @@
+// Instrumented finish trace: record phase/busy every 250ms in-page + capture unhandled rejections,
+// then click End the drive now and dump the timeline.
+// node tools/t10fin2.mjs
+import {launch} from './browser.mjs'; import {serve} from './static.mjs';
+const s = await serve([['/', 'dist/']], 8144), b = await launch();
+const STUB = "{const A=AudioContext;window.AudioContext=class extends A{constructor(o){super({...o,sinkId:{type:'none'}})}}}";
+let bad = 0;
+const ck = (c, n) => { console.log(c ? 'OK  ' : 'FAIL', n); if (!c) bad++; return !!c; };
+const until = async (p, f, n, t = 90000) => ck(await p.waitForFunction(f, null, {timeout: t, polling: 300}).then(() => true).catch(() => false), n);
+const cx = await b.newContext({viewport: {width: 1024, height: 768}});
+await cx.addInitScript(STUB);
+await cx.addInitScript(`window.__errs=[]; window.__ph=[]; addEventListener('unhandledrejection',e=>{window.__errs.push(String(e.reason&&e.reason.stack||e.reason).slice(0,400))}); addEventListener('error',e=>{window.__errs.push('ERR '+(e.message||'')+' '+(e.filename||'')+':'+(e.lineno||''))});`);
+const p = await cx.newPage();
+p.on('pageerror', e => console.log('[pw-pageerror]', (e.stack || e.message).slice(0, 300)));
+p.on('console', m => { if (m.type() === 'error') console.log('[pw-console]', m.text().slice(0, 200)); });
+await p.goto('http://localhost:8144/index.html');
+await until(p, 'window.__g && __g.ready', 'boot', 120000);
+await p.evaluate(`document.querySelector('.start .go')?.click()`);
+await until(p, '!document.querySelector(".campui").classList.contains("hide")', 'camp');
+await p.evaluate(`document.querySelector('.go.bk')?.click()`);
+await until(p, `!!document.querySelector('.bk1')`, 'bookings');
+await p.evaluate(`document.querySelector('.bk1')?.click()`);
+const aboardBtn = `[...document.querySelectorAll('.acts button')].find(x=>/aboard/i.test(x.textContent))`;
+await until(p, `!!(${aboardBtn})`, 'aboard button', 240000);
+await p.evaluate(`(${aboardBtn})?.click()`);
+await until(p, `__g.day.phase==='drive' && __g.day.party`, 'guest drive', 240000);
+await p.evaluate(`__g.inp.gas=1`);
+await p.waitForTimeout(4000);
+await p.evaluate(`__g.inp.gas=0`);
+await p.evaluate(`window.__ph=[]; window.__errs=[]; window.__iv=setInterval(()=>{window.__ph.push([((Date.now()-window.__t0)/1000).toFixed(1), __g.day.phase, __g.day.busy?1:0, document.querySelector('.card h2')?.textContent||''])},250); window.__t0=Date.now();`);
+await p.evaluate(`window.dispatchEvent(new KeyboardEvent('keydown',{code:'Escape',bubbles:true}))`);
+await until(p, `!!document.querySelector('.card')`, 'settings in drive', 30000);
+await p.evaluate(`(()=>{[...document.querySelectorAll('button')].find(x=>x.textContent.trim()==='End the drive now')?.click()})()`);
+console.log('clicked End; recording 45s...');
+await p.waitForTimeout(45000);
+const tl = await p.evaluate(`(()=>{clearInterval(window.__iv); const ph=window.__ph; const runs=[]; for(const r of ph){const last=runs[runs.length-1]; if(!last||last[1]!==r[1]||last[2]!==r[2]||(!r[3]&&!last[3])) runs.push(r); else if(r[3]&&last[3]!==r[3]) runs.push(r);} return {transitions:runs, errs:window.__errs, final:{phase:__g.day.phase,busy:__g.day.busy,day:__g.day.s.day,money:__g.day.s.money,rev:!!document.querySelector('.card .rev'),card:document.querySelector('.card h2')?.textContent||null}}})()`);
+console.log('phase transitions:', JSON.stringify(tl.transitions, null, 0));
+console.log('in-page errors:', JSON.stringify(tl.errs, null, 0));
+console.log('final:', JSON.stringify(tl.final));
+ck(tl.final.rev, 'summary card appeared');
+await cx.close();
+await b.close(); s.close();
+console.log(bad ? 'DONE with failures' : 'DONE clean');
+process.exit(bad ? 1 : 0);

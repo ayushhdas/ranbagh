@@ -1,0 +1,899 @@
+{
+ "nasreen_maya": [
+  [
+   "nasreen",
+   "Good morning! Zoya has been awake since four."
+  ],
+  [
+   "nasreen",
+   "Shh. Sit very still, everyone."
+  ],
+  [
+   "nasreen",
+   "Please, a little slower. Zoya is getting thrown about."
+  ],
+  [
+   "nasreen",
+   "Is there any need to go this fast?"
+  ],
+  [
+   "nasreen",
+   "Should we not be back at the gate by now?"
+  ],
+  [
+   "nasreen",
+   "Thank you, it was a lovely morning."
+  ],
+  [
+   "nasreen",
+   "Look, Zoya. Exactly like your book."
+  ],
+  [
+   "maya",
+   "Baba has told that story every winter since."
+  ],
+  [
+   "maya",
+   "Baba, can you see? Beside the grass!"
+  ],
+  [
+   "maya",
+   "You have a new story now, Baba."
+  ],
+  [
+   "maya",
+   "My father's back! Gently, please."
+  ],
+  [
+   "maya",
+   "I have not seen him smile like that in a long time."
+  ],
+  [
+   "maya",
+   "A peaceful morning. Thank you for the care."
+  ],
+  [
+   "maya",
+   "He was so looking forward to this."
+  ],
+  [
+   "maya",
+   "Baba, look. Look at the size of it."
+  ]
+ ],
+ "zoya": [
+  [
+   "zoya",
+   "Will we really see a tiger?"
+  ],
+  [
+   "zoya",
+   "There! There she is, Papa!"
+  ],
+  [
+   "zoya",
+   "She is looking right at us..."
+  ],
+  [
+   "zoya",
+   "I am going to draw her for my whole class!"
+  ],
+  [
+   "zoya",
+   "Ow! My elbow!"
+  ],
+  [
+   "zoya",
+   "Oh no. We scared her."
+  ],
+  [
+   "zoya",
+   "Mama, where are all the animals?"
+  ],
+  [
+   "zoya",
+   "That was the best day of my life!"
+  ],
+  [
+   "zoya",
+   "That one goes in my drawing too!"
+  ]
+ ],
+ "banerjee_host": [
+  [
+   "banerjee",
+   "Namaskar. In 1983 I saw one tail, for two seconds.",
+   "Namaskar. In nineteen eighty-three I saw one tail, for two seconds."
+  ],
+  [
+   "banerjee",
+   "Slowly, slowly. The forest is not going anywhere."
+  ],
+  [
+   "banerjee",
+   "Look at her. Just look at her."
+  ],
+  [
+   "banerjee",
+   "Every stripe. I can count every stripe."
+  ],
+  [
+   "banerjee",
+   "Young man, we have passed three trees I wanted to look at."
+  ],
+  [
+   "banerjee",
+   "Ah. We were too loud for her."
+  ],
+  [
+   "banerjee",
+   "Forty years I waited. It was worth every one."
+  ],
+  [
+   "banerjee",
+   "In 1983 they told us there were none left.",
+   "In nineteen eighty-three they told us there were none left."
+  ],
+  [
+   "host",
+   "Here is the box. Keep it out of the sun. Go!"
+  ],
+  [
+   "host",
+   "Here is the box. Go!"
+  ]
+ ],
+ "anna": [
+  [
+   "anna",
+   "Hello! We have one morning and one empty page to fill."
+  ],
+  [
+   "anna",
+   "Tiger! Can you get us closer? Slowly."
+  ],
+  [
+   "anna",
+   "That is the cover. That is the cover!"
+  ],
+  [
+   "anna",
+   "I have four hundred pictures and I want to look at all of them."
+  ],
+  [
+   "anna",
+   "We will drive straight past her at this speed."
+  ],
+  [
+   "anna",
+   "The light is getting hard. Any sign of her?"
+  ],
+  [
+   "anna",
+   "Best morning we have had in India."
+  ],
+  [
+   "anna",
+   "We cannot print an empty road."
+  ],
+  [
+   "anna",
+   "Yes! That is a second page."
+  ]
+ ],
+ "peter": [
+  [
+   "peter",
+   "If you find her, please switch off and let us work."
+  ],
+  [
+   "peter",
+   "Light is good. Let's go."
+  ],
+  [
+   "peter",
+   "Hold it here. Don't move the jeep."
+  ],
+  [
+   "peter",
+   "Easy! These lenses cost more than the jeep."
+  ],
+  [
+   "peter",
+   "No! She was just turning to us."
+  ],
+  [
+   "peter",
+   "What are you doing?"
+  ],
+  [
+   "peter",
+   "We are past closing time, aren't we?"
+  ],
+  [
+   "peter",
+   "We will book again. And we will name your camp in the magazine."
+  ],
+  [
+   "peter",
+   "Some of it is usable. Thanks for trying."
+  ],
+  [
+   "peter",
+   "Side light, clean background. Hold it there."
+  ]
+ ],
+ "imran_arjun": [
+  [
+   "imran",
+   "Hold on tight, Zoya. Here we go."
+  ],
+  [
+   "imran",
+   "I have never been this close to anything so beautiful."
+  ],
+  [
+   "imran",
+   "Careful! What was that?"
+  ],
+  [
+   "imran",
+   "We will tell everyone in Lucknow. Thank you."
+  ],
+  [
+   "imran",
+   "I am sorry, but this is not what we were promised."
+  ],
+  [
+   "arjun",
+   "My hands are shaking. I hope these come out."
+  ],
+  [
+   "arjun",
+   "Can we take the holes slower?"
+  ],
+  [
+   "arjun",
+   "We hit something! Is everyone all right?"
+  ],
+  [
+   "arjun",
+   "Perhaps we should stop and listen for the deer?"
+  ],
+  [
+   "arjun",
+   "The gate closes at half past nine, does it not?"
+  ]
+ ],
+ "raghu_animals1": [
+  [
+   "guard",
+   "Tigress. She walks 10 to 20 km a night and marks every corner of her range. Her stripes are as individual as a fingerprint.",
+   "Tigress. She walks ten to twenty kilometres a night and marks every corner of her range. Her stripes are as individual as a fingerprint."
+  ],
+  [
+   "guard",
+   "Leopard. Shares the forest with the tigress by staying out of her way."
+  ],
+  [
+   "guard",
+   "Indian rhinoceros. One horn, poor eyesight, excellent hearing. Hunted almost to extinction for that horn."
+  ],
+  [
+   "guard",
+   "Asian elephant. Lives in families led by the oldest female. Never drive between a mother and her calf."
+  ],
+  [
+   "guard",
+   "Sloth bear. Eats termites and honey. It rarely runs from anything."
+  ],
+  [
+   "guard",
+   "Mugger crocodile. Suns itself on the bank and slips away without a splash."
+  ],
+  [
+   "guard",
+   "Indian vulture. Ninety-nine in every hundred have vanished since the 1990s.",
+   "Indian vulture. Ninety-nine in every hundred have vanished since the nineteen-nineties."
+  ]
+ ],
+ "raghu_animals2": [
+  [
+   "guard",
+   "Gaur. The largest wild cattle on earth. A bull can weigh as much as your jeep."
+  ],
+  [
+   "guard",
+   "Chinkara. A small gazelle of open ground. It can go for weeks without drinking."
+  ],
+  [
+   "guard",
+   "Peafowl. India's national bird. It calls before rain, and at tigers."
+  ],
+  [
+   "guard",
+   "Macaque. Temple monkeys. Close the food box."
+  ],
+  [
+   "guard",
+   "Chital. The spotted deer. Its alarm call is the best tiger detector in the forest."
+  ],
+  [
+   "guard",
+   "Nilgai. Asia's biggest antelope, and a frequent visitor to farmers' fields."
+  ],
+  [
+   "guard",
+   "Wild boar. A family can root up a field of peas in one night."
+  ]
+ ],
+ "raghu_places": [
+  [
+   "guard",
+   "Nobody remembers which king built it. The monkeys hold it now."
+  ],
+  [
+   "guard",
+   "The old people still leave marigolds here before they walk in the forest."
+  ],
+  [
+   "guard",
+   "From up there you can count every deer on the meadow."
+  ],
+  [
+   "guard",
+   "Farmers sit up here at night, with a torch and a drum, to save the crop."
+  ],
+  [
+   "guard",
+   "My grandfather carried those planks. Mind the edges."
+  ],
+  [
+   "guard",
+   "Khurd. Forty families, two wells, and too many boar."
+  ],
+  [
+   "guard",
+   "Everything that lives here comes to this water sooner or later."
+  ],
+  [
+   "guard",
+   "You can cross here all winter. In July you would need a boat."
+  ],
+  [
+   "guard",
+   "Elephants cross here. Look at the mud."
+  ]
+ ],
+ "raghu_drive1": [
+  [
+   "guard",
+   "She hit us! Back, back!"
+  ],
+  [
+   "guard",
+   "Again! Give her room!"
+  ],
+  [
+   "guard",
+   "All right. Someone else will have to go."
+  ],
+  [
+   "guard",
+   "They will want a better one than that. Closer, and a clear view."
+  ],
+  [
+   "guard",
+   "Here. Look, four toes and no claws. A big male, going that way."
+  ],
+  [
+   "guard",
+   "I cannot judge him from that. Closer."
+  ],
+  [
+   "guard",
+   "There. Gently now. Gently."
+  ],
+  [
+   "guard",
+   "Go on. Go!"
+  ],
+  [
+   "guard",
+   "They are moving. Again!"
+  ]
+ ],
+ "raghu_drive2": [
+  [
+   "guard",
+   "#One",
+   "One."
+  ],
+  [
+   "guard",
+   "#Two",
+   "Two."
+  ],
+  [
+   "guard",
+   "#Three",
+   "Three."
+  ],
+  [
+   "guard",
+   "#Four",
+   "Four."
+  ],
+  [
+   "guard",
+   "#Five",
+   "Five."
+  ],
+  [
+   "guard",
+   "#Six",
+   "Six."
+  ],
+  [
+   "guard",
+   "#Seven",
+   "Seven."
+  ],
+  [
+   "guard",
+   "#Eight",
+   "Eight."
+  ]
+ ],
+ "raghu_hard1": [
+  [
+   "guard",
+   "There, a wire. By that tree."
+  ],
+  [
+   "guard",
+   "Stop. I see one."
+  ],
+  [
+   "guard",
+   "Another. They have been busy here."
+  ],
+  [
+   "guard",
+   "Too far back. It is hit. Watch where it goes."
+  ]
+ ],
+ "raghu_hard2": [
+  [
+   "guard",
+   "Clean. It felt nothing."
+  ],
+  [
+   "guard",
+   "Down. Good shot."
+  ],
+  [
+   "guard",
+   "Missed. Let them settle."
+  ],
+  [
+   "guard",
+   "High. Breathe out, then press."
+  ],
+  [
+   "guard",
+   "Only the ones in the field. Nothing else, and never towards the houses."
+  ]
+ ],
+ "raghu_hard3": [
+  [
+   "guard",
+   "We left a wounded animal out there. That is on us."
+  ],
+  [
+   "guard",
+   "Hands where I can see them. All of you. It is finished."
+  ],
+  [
+   "guard",
+   "Forest Department. Put that down. Slowly."
+  ],
+  [
+   "guard",
+   "You two are coming with us."
+  ]
+ ],
+ "raghu_hard4": [
+  [
+   "guard",
+   "That rifle is evidence. Do not touch it."
+  ],
+  [
+   "guard",
+   "Nobody move!"
+  ],
+  [
+   "guard",
+   "They heard us! On the bike, go!"
+  ]
+ ],
+ "raghu_hard5": [
+  [
+   "guard",
+   "There! On the motorbike. After them!"
+  ],
+  [
+   "guard",
+   "No! Never her. Take your finger off that."
+  ],
+  [
+   "guard",
+   "Not that one. Put it down."
+  ]
+ ],
+ "ken1": [
+  [
+   "ken",
+   "Hi. Forget I write for a living. Just do what you always do."
+  ],
+  [
+   "ken",
+   "So, how many mornings do you see nothing at all?"
+  ],
+  [
+   "ken",
+   "Oh. Oh, wow. OK."
+  ],
+  [
+   "ken",
+   "I forgot to write anything down. I am just staring."
+  ],
+  [
+   "ken",
+   "Right. That is the first paragraph sorted."
+  ],
+  [
+   "ken",
+   "My pen just went through the page."
+  ],
+  [
+   "ken",
+   "Is this a safari or a rally?"
+  ],
+  [
+   "ken",
+   "She did not like that, did she?"
+  ]
+ ],
+ "ken2": [
+  [
+   "ken",
+   "Noted."
+  ],
+  [
+   "ken",
+   "Is it usually this quiet?"
+  ],
+  [
+   "ken",
+   "I will have to mention the time, you know."
+  ],
+  [
+   "ken",
+   "You will like what I write. Trust me."
+  ],
+  [
+   "ken",
+   "Decent morning. I will be fair."
+  ],
+  [
+   "ken",
+   "I will send you a copy. You may not want to read it."
+  ],
+  [
+   "ken",
+   "Nobody told me about these. Why does nobody mention these?"
+  ],
+  [
+   "ken",
+   "That is going in the opening paragraph."
+  ]
+ ],
+ "radio_messages1": [
+  [
+   "radio",
+   "The yearly count has begun. Find five different herds of deer, antelope or gaur and let Raghu write them down."
+  ],
+  [
+   "radio",
+   "Elephants are eating the village wheat. Turn them back to the forest with your horn. Do not get close."
+  ],
+  [
+   "radio",
+   "Nilgai have ruined two fields. The village holds a permit for one."
+  ],
+  [
+   "radio",
+   "Boar are in the peas again. The village holds a permit for two."
+  ]
+ ],
+ "radio_messages2": [
+  [
+   "radio",
+   "A boy in Khurd has been bitten by a krait. The serum is in our camp. Every minute counts."
+  ],
+  [
+   "radio",
+   "Everything we have found points to one place: a camp in the south-west, off every track. Go in quietly. If they hear you, they will run."
+  ],
+  [
+   "radio",
+   "#snares",
+   "Wire snares have been set."
+  ],
+  [
+   "radio",
+   "#snares2",
+   "Drive slowly, look between the trees, and take out every one."
+  ]
+ ],
+ "radio_messages3": [
+  [
+   "radio",
+   "#deer",
+   "A deer is caught in a wire."
+  ],
+  [
+   "radio",
+   "#deer2",
+   "Come up slowly, or it will tear itself to pieces."
+  ],
+  [
+   "radio",
+   "#shots",
+   "Rifle shots."
+  ],
+  [
+   "radio",
+   "#shots2",
+   "Nobody has a permit there. Go, and stop them."
+  ],
+  [
+   "radio",
+   "#tracks",
+   "Leopard tracks cross the road."
+  ],
+  [
+   "radio",
+   "#tracks2",
+   "We need to know if he is healthy. Follow them and bring back a picture."
+  ],
+  [
+   "radio",
+   "#mag",
+   "A magazine wants a good photograph."
+  ],
+  [
+   "radio",
+   "#seen",
+   "Trackers saw one."
+  ],
+  [
+   "radio",
+   "#moved",
+   "It has moved. Look again."
+  ]
+ ],
+ "radio_places1": [
+  [
+   "radio",
+   "@by the ridge track",
+   "By the ridge track."
+  ],
+  [
+   "radio",
+   "@in the bamboo",
+   "In the bamboo."
+  ],
+  [
+   "radio",
+   "@below the temple",
+   "Below the temple."
+  ],
+  [
+   "radio",
+   "@along the banyan track",
+   "Along the banyan track."
+  ],
+  [
+   "radio",
+   "@off the east road",
+   "Off the east road."
+  ],
+  [
+   "radio",
+   "@on the north meadow",
+   "On the north meadow."
+  ],
+  [
+   "radio",
+   "@on the field road",
+   "On the field road."
+  ],
+  [
+   "radio",
+   "%a leopard",
+   "A leopard."
+  ],
+  [
+   "radio",
+   "%a rhinoceros",
+   "A rhinoceros."
+  ],
+  [
+   "radio",
+   "%an elephant",
+   "An elephant."
+  ],
+  [
+   "radio",
+   "%a sloth bear",
+   "A sloth bear."
+  ],
+  [
+   "radio",
+   "%a mugger crocodile",
+   "A mugger crocodile."
+  ]
+ ],
+ "radio_places2": [
+  [
+   "radio",
+   "%a vulture",
+   "A vulture."
+  ],
+  [
+   "radio",
+   "%a chinkara",
+   "A chinkara."
+  ],
+  [
+   "radio",
+   "%a peacock",
+   "A peacock."
+  ],
+  [
+   "radio",
+   "%a macaque",
+   "A macaque."
+  ],
+  [
+   "radio",
+   "%a chital",
+   "A chital."
+  ],
+  [
+   "radio",
+   "%a nilgai",
+   "A nilgai."
+  ],
+  [
+   "radio",
+   "%a wild boar",
+   "A wild boar."
+  ],
+  [
+   "radio",
+   ">north",
+   "To the north of you."
+  ],
+  [
+   "radio",
+   ">north-east",
+   "To the north-east of you."
+  ],
+  [
+   "radio",
+   ">east",
+   "To the east of you."
+  ],
+  [
+   "radio",
+   ">south-east",
+   "To the south-east of you."
+  ],
+  [
+   "radio",
+   ">south",
+   "To the south of you."
+  ]
+ ],
+ "radio_places3": [
+  [
+   "radio",
+   ">south-west",
+   "To the south-west of you."
+  ],
+  [
+   "radio",
+   ">west",
+   "To the west of you."
+  ],
+  [
+   "radio",
+   ">north-west",
+   "To the north-west of you."
+  ],
+  [
+   "radio",
+   "~our camp",
+   "Near our camp."
+  ],
+  [
+   "radio",
+   "~the old temple",
+   "Near the old temple."
+  ],
+  [
+   "radio",
+   "~the shrine",
+   "Near the shrine."
+  ],
+  [
+   "radio",
+   "~the meadow tower",
+   "Near the meadow tower."
+  ],
+  [
+   "radio",
+   "~the field tower",
+   "Near the field tower."
+  ],
+  [
+   "radio",
+   "~the bridge",
+   "Near the bridge."
+  ],
+  [
+   "radio",
+   "~Khurd village",
+   "Near Khurd village."
+  ],
+  [
+   "radio",
+   "~the waterhole",
+   "Near the waterhole."
+  ],
+  [
+   "radio",
+   "~the north ford",
+   "Near the north ford."
+  ],
+  [
+   "radio",
+   "~the south ford",
+   "Near the south ford."
+  ]
+ ],
+ "fix_got": [
+  [
+   "guard",
+   "#got",
+   "Got them."
+  ]
+ ],
+ "fix_tigress": [
+  [
+   "radio",
+   "%the tigress",
+   "The tigress."
+  ]
+ ],
+ "fix_gaur": [
+  [
+   "radio",
+   "%a gaur",
+   "A gaur."
+  ]
+ ]
+}

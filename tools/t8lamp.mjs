@@ -1,0 +1,28 @@
+// Night headlight cone: standard vs roof-spotlight upgrade.
+import {launch} from './browser.mjs'; import {serve} from './static.mjs';
+const s = await serve([['/', (process.env.SITE || 'dist') + '/']], 8155), b = await launch();
+const STUB = "{const A=AudioContext;window.AudioContext=class extends A{constructor(o){super({...o,sinkId:{type:'none'}})}}}";
+let bad = 0;
+const cx = await b.newContext({viewport: {width: 800, height: 500}});
+await cx.addInitScript(STUB);
+const p = await cx.newPage();
+p.on('pageerror', e => { bad++; console.log('[pageerror]', (e.stack || e.message).slice(0, 250)); });
+const G = f => p.evaluate(f), wait = ms => p.waitForTimeout(ms);
+const until = async (f, n, t = 60000) => { const ok = await p.waitForFunction(f, null, {timeout: t, polling: 250}).then(() => true).catch(() => false); console.log(ok ? 'OK  ' : 'MISS', n); return ok; };
+const snap = async path => { await G('__g.want=3'); await p.waitForFunction('__g.want===0', null, {timeout: 60000, polling: 300}).catch(() => {}); await p.screenshot({path, type: 'jpeg', quality: 88, timeout: 120000}); console.log('snap', path); };
+await p.goto('http://localhost:8155/index.html');
+await until('window.__g && __g.ready', 'boot', 90000);
+await G(`(()=>{const g=__g,R=g.r.render.bind(g.r);g.want=0;g.r.render=(...a)=>{if(g.want>0){g.want--;R(...a)}}})()`);
+await G(`document.querySelector('.start .go')?.click()`);
+await until('!document.querySelector(".campui").classList.contains("hide") || __g.day.phase==="drive"', 'camp ui');
+await G('__g.day.alone(null)');
+await until('__g.day.phase==="drive"', 'solo drive');
+await G(`(()=>{const g=__g;g.night=true;if(!g.lights)g.toggleLights();const cp=g.r.w.j.camp.park;g.car.park(cp[0],cp[1],0);for(let i=0;i<40;i++)g.car.update(1/60,{steer:0,gas:0,brake:0});g.cam.set('chase',g.car);g.cam.fresh=true;return JSON.stringify({lights:g.lights,night:g.night,spot:g.r.spot})})()`);
+await G('__g.want=16');await p.waitForFunction('__g.want===0',null,{timeout:90000,polling:300}).catch(()=>{});await wait(600);
+await snap('/home/user/ranbagh/screenshots/t8-lamp-std.jpg');
+console.log('spot on:', await G(`(()=>{__g.r.spot=1.6;return __g.r.spot})()`));
+await G('__g.want=12');await p.waitForFunction('__g.want===0',null,{timeout:90000,polling:300}).catch(()=>{});await wait(600);
+await snap('/home/user/ranbagh/screenshots/t8-lamp-spot.jpg');
+console.log('errors:', bad);
+await b.close(); s.close();
+process.exit(bad ? 1 : 0);

@@ -1,0 +1,53 @@
+// Pinpoint finish() early exit: wrap candidate calls with step logging, click End the drive now.
+// node tools/t10fin3.mjs
+import {launch} from './browser.mjs'; import {serve} from './static.mjs';
+const s = await serve([['/', 'dist/']], 8145), b = await launch();
+const STUB = "{const A=AudioContext;window.AudioContext=class extends A{constructor(o){super({...o,sinkId:{type:'none'}})}}}";
+const cx = await b.newContext({viewport: {width: 1024, height: 768}});
+await cx.addInitScript(STUB);
+await cx.addInitScript(`window.__errs=[]; addEventListener('unhandledrejection',e=>{window.__errs.push(String(e.reason&&e.reason.stack||e.reason).slice(0,500))}); addEventListener('error',e=>{window.__errs.push('ERR '+(e.message||''))});`);
+const p = await cx.newPage();
+p.on('pageerror', e => console.log('[pw]', (e.stack || e.message).slice(0, 250)));
+p.on('console', m => { if (m.type() === 'error') console.log('[pw-console]', m.text().slice(0, 200)); });
+const until = async (f, n, t = 120000) => { const ok = await p.waitForFunction(f, null, {timeout: t, polling: 300}).then(() => true).catch(() => false); console.log(ok ? 'OK  ' : 'FAIL', n); return ok; };
+await p.goto('http://localhost:8145/index.html');
+await until('window.__g && __g.ready', 'boot');
+await p.evaluate(`document.querySelector('.start .go')?.click()`);
+await until(`!document.querySelector(".campui").classList.contains("hide")`, 'camp');
+await p.evaluate(`document.querySelector('.go.bk')?.click()`);
+await until(`!!document.querySelector('.bk1')`, 'bookings');
+await p.evaluate(`document.querySelector('.bk1')?.click()`);
+const aboardBtn = `[...document.querySelectorAll('.acts button')].find(x=>/aboard/i.test(x.textContent))`;
+await until(`!!(${aboardBtn})`, 'aboard button', 240000);
+await p.evaluate(`(${aboardBtn})?.click()`);
+await until(`__g.day.phase==='drive' && __g.day.party`, 'guest drive', 240000);
+await p.evaluate(`__g.inp.gas=1`);
+await p.waitForTimeout(3000);
+await p.evaluate(`__g.inp.gas=0`);
+// instrument finish internals
+await p.evaluate(`(()=>{ const g=__g, d=g.day, W=(o,k,label)=>{ const orig=o[k]; if(typeof orig!=='function'){window.__steps.push(label+' NOTFN'); return;} o[k]=function(...a){ window.__steps.push(label+' enter '+JSON.stringify(a.map(x=>typeof x==='number'?x:typeof x))); try { const r=orig.apply(this,a); window.__steps.push(label+' ok'); return r; } catch(e){ window.__steps.push(label+' THROW '+String(e&&e.stack||e).slice(0,300)); throw e; } }; };
+window.__steps=[]; window.__t0=Date.now();
+const lap=()=>((Date.now()-window.__t0)/1000).toFixed(2);
+const raw=W; // alias
+const wrap=(o,k,label)=>{ const orig=o[k]; o[k]=function(...a){ window.__steps.push(lap()+' '+label+' enter'); try { const r=orig.apply(this,a); if(r&&typeof r.then==='function'){ return r.then(v=>{window.__steps.push(lap()+' '+label+' resolved'); return v;},e=>{window.__steps.push(lap()+' '+label+' REJECTED '+String(e&&e.stack||e).slice(0,300)); throw e;}); } window.__steps.push(lap()+' '+label+' ok'); return r; } catch(e){ window.__steps.push(lap()+' '+label+' THROW '+String(e&&e.stack||e).slice(0,300)); throw e; } }; };
+wrap(d.jobs,'clear','jobs.clear');
+wrap(g.car,'park','car.park');
+wrap(d,'fade','day.fade');
+wrap(d,'hush','day.hush');
+wrap(d,'line','day.line');
+wrap(d,'reckon','day.reckon');
+wrap(d,'camp','day.camp');
+wrap(d,'start','day.start');
+const cu=g.car.update.bind(g.car); let cn=0; g.car.update=(dt,inp)=>{ if(cn<3||cn%50===0) window.__steps.push(lap()+' car.update #'+cn); cn++; return cu(dt,inp); };
+window.__steps.push(lap()+' instrumented');
+})()`);
+await p.evaluate(`window.dispatchEvent(new KeyboardEvent('keydown',{code:'Escape',bubbles:true}))`);
+await until(`!!document.querySelector('.card')`, 'settings in drive', 30000);
+await p.evaluate(`(()=>{[...document.querySelectorAll('button')].find(x=>x.textContent.trim()==='End the drive now')?.click()})()`);
+console.log('clicked End; waiting 25s...');
+await p.waitForTimeout(25000);
+const out = await p.evaluate(`(()=>({steps:window.__steps, errs:window.__errs, phase:__g.day.phase, busy:__g.day.busy, party:__g.day.party?__g.day.party.id:null, day:__g.day.s.day, money:__g.day.s.money, fade:__g.r.fade, fadeTo:__g.day.fadeTo}))()`);
+console.log('STEPS:'); for (const s2 of out.steps) console.log(' ', s2);
+console.log('ERRS:', JSON.stringify(out.errs));
+console.log('STATE:', JSON.stringify({phase: out.phase, busy: out.busy, party: out.party, day: out.day, money: out.money, fade: out.fade, fadeTo: out.fadeTo}));
+await cx.close(); await b.close(); s.close();

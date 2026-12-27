@@ -1,0 +1,2 @@
+import fs from 'fs';
+for(const k of fs.readdirSync('/var/tmp/r/phm')){const g=JSON.parse(fs.readFileSync(`/var/tmp/r/phm/${k}/${k}.gltf`));console.log(k,'nodes',g.nodes.length,g.nodes.slice(0,10).map(n=>n.name).join(','));g.meshes.forEach(m=>console.log('  ',m.name,m.primitives.map(p=>{const a=g.accessors[p.attributes.POSITION];return `${g.materials[p.material].name}:${g.materials[p.material].alphaMode||'O'} v${a.count} t${g.accessors[p.indices].count/3} [${a.min.map(x=>x.toFixed(2))}]..[${a.max.map(x=>x.toFixed(2))}]`}).join(' ; ')));}

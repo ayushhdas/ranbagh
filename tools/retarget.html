@@ -1,0 +1,28 @@
+<!doctype html><script type="importmap">{"imports":{"three":"/nm/three/build/three.module.js","three/addons/":"/nm/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three'; import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+const load=async f=>{const g=await new GLTFLoader().loadAsync('/glb/'+f+'.glb');let sk;g.scene.traverse(n=>{if(n.isSkinnedMesh&&(!sk||n.skeleton.bones.length>=sk.skeleton.bones.length))sk=n;});return{g,sk,b:sk.skeleton.bones}};
+const bindW=o=>o.sk.skeleton.boneInverses.map(m=>new THREE.Matrix4().copy(o.sk.bindMatrixInverse?new THREE.Matrix4():m).multiply(m.clone().invert()));
+const nm=b=>b.name.replace(/_\d+$/,'');
+window.joints=async f=>{const o=await load(f);o.g.scene.updateMatrixWorld(true);const B=bindW(o);const p=new THREE.Vector3();return{clip:o.g.animations.map(a=>[a.name,a.duration]),mesh:o.sk.matrixWorld.elements.map(v=>+v.toFixed(3)),j:o.b.map((b,i)=>{p.setFromMatrixPosition(B[i]);const w=new THREE.Vector3().setFromMatrixPosition(b.matrixWorld);return nm(b)+' bind '+p.toArray().map(v=>v.toFixed(1)).join(',')+' rest '+w.toArray().map(v=>v.toFixed(1)).join(',')})}};
+
+const V=THREE.Vector3,Q=THREE.Quaternion,M4=THREE.Matrix4;
+const MAP={'Bip01_Pelvis':['spine_bn_skn_01'],'Bip01_Spine':['spine_bn_skn_02'],'Bip01_Spine1':['spine_bn_skn_04'],'Bip01_Spine2':['spine_bn_skn_05'],'Bip01_Neck':['neck_bn_skn_03'],'Bip01_Head':['head']};
+const LEG=[['Clavicle','UpperArm','scapula','F_Leg_01'],['UpperArm','Forearm','F_Leg_01','F_Leg_02'],['Forearm','Hand','F_Leg_02','F_leg_03'],['Hand','Finger0','F_leg_03','F_paw'],['Finger0',null,'F_paw',null],['Thigh','Calf','B_Leg_01','B_Leg_02'],['Calf','HorseLink','B_Leg_02','B_Leg_03'],['HorseLink','Foot','B_Leg_03','B_paw'],['Foot',null,'B_paw',null]];
+const pick=(o,re)=>o.b.findIndex(b=>nm(b).toLowerCase()===re.toLowerCase());
+let T;const src=async()=>{T??=await load('runTiger');T.B??=bindW(T);return T};
+const parents=o=>o.b.map(b=>o.b.indexOf(b.parent));
+function pack(frames){return frames.map(f=>Array.from(f))}
+window.tigerMesh=async()=>{const o=await src(),g=o.sk.geometry,a=k=>Array.from(g.attributes[k].array);const m=o.sk.material;const c=document.createElement('canvas');c.width=m.map.image.width;c.height=m.map.image.height;c.getContext('2d').drawImage(m.map.image,0,0);
+ return{names:o.b.map(nm),parents:parents(o),bind:o.B.map(m=>new V().setFromMatrixPosition(m).toArray()),pos:a('position'),nrm:a('normal'),uv:a('uv'),ji:a('skinIndex'),jw:Array.from({length:g.attributes.skinWeight.count*4},(_,i)=>g.attributes.skinWeight.getComponent(i>>2,i&3)),idx:Array.from(g.index.array),flip:m.map.flipY,map:c.toDataURL('image/png')}};
+window.native=async(fps)=>{const o=await src(),mx=new THREE.AnimationMixer(o.g.scene),c=o.g.animations[0];mx.clipAction(c).play();const n=Math.round(c.duration*fps),out=[];for(let f=0;f<n;f++){mx.setTime(f*c.duration/n);o.g.scene.updateMatrixWorld(true);const F=[];o.b.forEach((b,i)=>{const m=new M4().multiplyMatrices(b.matrixWorld,o.sk.skeleton.boneInverses[i]).multiply(o.sk.bindMatrix);F.push(...m.elements)});out.push(F)}return{dur:c.duration,frames:out}};
+window.retarget=async(file,fps,opt={})=>{const o=await src(),L=await load(file);const LB=bindW(L),mx=new THREE.AnimationMixer(L.g.scene),c=L.g.animations[0];mx.clipAction(c).play();const TP=o.B.map(m=>new V().setFromMatrixPosition(m)),LP=LB.map(m=>new V().setFromMatrixPosition(m));const LR=LB.map(m=>new Q().setFromRotationMatrix(new M4().extractRotation(m)));
+ const par=parents(o),map=o.b.map(()=>null);for(const k in MAP)map[pick(o,k)]={l:pick(L,'b_'+MAP[k][0]),q:new Q()};
+ for(const s of['L','R'])for(const[a,ac,l,lc]of LEG){const i=pick(o,`Bip01_${s}_${a}`),j=pick(L,`b_${s}_${l}`);if(i<0||j<0)throw Error('map '+s+a+' '+i+' '+j);const q=new Q();if(ac){const ic=pick(o,`Bip01_${s}_${ac}`),jc=pick(L,`b_${s}_${lc}`);if(ic<0||jc<0)throw Error('map2 '+ac+lc);q.setFromUnitVectors(TP[ic].clone().sub(TP[i]).normalize(),LP[jc].clone().sub(LP[j]).normalize())}map[i]={l:j,q}}
+ const TL=['Bip01_Tail','Bip01_Tail1','Bip01_Tail2','Bip01_Tail3','Bip01_Tail4'];TL.forEach((t,k)=>{const i=pick(o,t);if(i<0)return;const j=pick(L,'b_tail_0'+(1+k*2)),jc=pick(L,'b_tail_0'+(2+k*2)),ic=pick(o,TL[k+1]);const q=new Q();const d=ic>=0?TP[ic].clone().sub(TP[i]).normalize():TP[i].clone().sub(TP[par[i]]).normalize();q.setFromUnitVectors(d,new V(0,0,-1));map[i]={l:j,q}});
+ const n=Math.round(c.duration*fps),out=[],hip=pick(o,'Bip01_Pelvis'),lh=pick(L,'b_spine_bn_skn_01');let h0=null;const info=[];
+ for(let f=0;f<n;f++){mx.setTime(f*c.duration/n);L.g.scene.updateMatrixWorld(true);const D=[],P=[],F=[];const lp=new V().setFromMatrixPosition(L.b[lh].matrixWorld);h0??=lp.clone();info.push(lp.toArray().map(v=>+v.toFixed(1)));
+  const p0=TP[hip].clone();p0.y+=(lp.y-LP[lh].y)*.745;p0.x+=(lp.x-h0.x)*.0;
+  o.b.forEach((b,i)=>{let d;if(map[i]){const w=new Q();L.b[map[i].l].getWorldQuaternion(w);d=w.multiply(LR[map[i].l].clone().invert()).multiply(map[i].q)}else d=par[i]>=0?D[par[i]].clone():new Q();D[i]=d;P[i]=i===hip?p0:par[i]>=0?P[par[i]].clone().add(TP[i].clone().sub(TP[par[i]]).applyQuaternion(D[par[i]])):TP[i].clone();const t=P[i].clone().sub(TP[i].clone().applyQuaternion(d));F.push(...new M4().compose(t,d,new V(1,1,1)).elements)});out.push(F)}
+ return{dur:c.duration,frames:out,info:[info[0],info[n>>1],info[n-1]]}};
+window.ready=true;</script>

@@ -1,0 +1,18 @@
+// Background thread: unpacks files stored by tools/squeeze.py, and turns ASTC textures into plain pixels for graphics chips that cannot read ASTC.
+interface Lz { memory: WebAssembly.Memory; base(): number; unpack(src: number, n: number, dst: number, size: number): number; restore(a: number, o: number, n: number, kind: number, s: number): void; _initialize(): void }
+interface Astc { memory: WebAssembly.Memory; get(n: number): number; put(p: number): void; decode(src: number, n: number, w: number, h: number, bx: number, by: number, dst: number): number; _initialize(): void }
+export interface Pixels { w: number; h: number; mips: ArrayBuffer[] }
+let lz: Promise<Lz> | null = null, astc: Promise<Astc> | null = null;
+const open = async <T extends { _initialize(): void }>(url: string): Promise<T> => { const r = await fetch(url); if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`); const no = () => 0; const i = await WebAssembly.instantiate(await r.arrayBuffer(), { wasi_snapshot_preview1: { fd_close: no, fd_seek: no, fd_write: no } }); const x = i.instance.exports as unknown as T; x._initialize(); return x; };
+const room = (m: WebAssembly.Memory, n: number) => { const need = Math.ceil((n - m.buffer.byteLength) / 65536); if (need > 0) m.grow(need); };
+async function unpack(b: ArrayBuffer, at: string) {
+  const v = new DataView(b), size = v.getUint32(4, true), kind = v.getUint8(8), s = v.getUint32(12, true), n = b.byteLength - 16, x = await (lz ??= open<Lz>(at + 'lz.wasm')); const src = x.base(), one = src + (n + 64 & ~63), two = one + (size + 64 & ~63); room(x.memory, kind ? two + size + 64 : two); new Uint8Array(x.memory.buffer, src, n).set(new Uint8Array(b, 16)); const got = x.unpack(src, n, one, size); if (got !== size) throw new Error(`unpacked ${got} of ${size} bytes`); if (kind) x.restore(one, two, size, kind, s); const o = kind ? two : one; return x.memory.buffer.slice(o, o + size) as ArrayBuffer;
+}
+async function pixels(b: ArrayBuffer, at: string, drop: number): Promise<Pixels> {
+  const x = await (astc ??= open<Astc>(at + 'astc.wasm')), L = new DataView(b).getUint32(0, true), j = JSON.parse(new TextDecoder().decode(new Uint8Array(b, 4, L))) as { w: number; h: number; layers: number; blk: string; mips: number[] }, [bx, by] = j.blk.split('x').map(Number); const dr = Math.min(drop, Math.max(0, Math.floor(Math.log2(Math.max(j.w, j.h))) - 8), j.mips.length - 1), mips: ArrayBuffer[] = []; let a = 4 + L;
+  j.mips.forEach((n, m) => { if (m < dr) { a += n * j.layers; return; } const w = Math.max(1, j.w >> m), h = Math.max(1, j.h >> m), one = w * h * 4, out = new Uint8Array(one * j.layers), s = x.get(n), d = x.get(one); if (!s || !d) throw new Error('out of memory'); for (let l = 0; l < j.layers; l++) { new Uint8Array(x.memory.buffer, s, n).set(new Uint8Array(b, a, n)); a += n; const e = x.decode(s, n, w, h, bx, by, d); if (e) throw new Error(`ASTC decoder error ${e}`); out.set(new Uint8Array(x.memory.buffer, d, one), l * one); } x.put(s); x.put(d); mips.push(out.buffer as ArrayBuffer); });
+  return { w: j.w >> dr, h: j.h >> dr, mips };
+}
+const packed = (b: ArrayBuffer) => b.byteLength > 20 && new DataView(b).getUint32(0, true) === 0x315a4252;
+const post = self.postMessage.bind(self) as (m: unknown, t: Transferable[]) => void;
+self.onmessage = async (e: MessageEvent<{ buf: ArrayBuffer; at: string; rgba: boolean; drop: number }>) => { const { buf, at, rgba, drop } = e.data; try { const b = packed(buf) ? await unpack(buf, at) : buf; if (rgba) { const p = await pixels(b, at, drop); post({ out: p }, p.mips); } else post({ out: b }, [b]); } catch (err) { post({ err: String((err as Error)?.message ?? err) }, []); } };

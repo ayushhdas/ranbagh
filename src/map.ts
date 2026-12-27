@@ -1,0 +1,36 @@
+// The map of the reserve: painted once from the real ground data, then used small beside the jeep and large on its own page.
+import { clamp } from './math'; import { HALF, type World } from './world'; import type { P2, Roads } from './roads';
+/** something worth marking: a point, or a circle to search */
+export interface Mark { x: number; z: number; label: string; r?: number; tone?: 'goal' | 'find' | 'info'; /** also shown out in the world, with its distance */ sign?: boolean; y?: number }
+export interface Place { id: string; name: string; x: number; z: number; r: number; said: string }
+export const TONE = { goal: '#f0b04f', find: '#f4ead2', info: '#9fc7c4' };
+const S = 1024;
+export class Chart {
+  base = document.createElement('canvas'); route: P2[] = []; private t = 0;
+  constructor(private w: World, private roads: Roads, public places: Place[]) { this.paint(); }
+  private paint() {
+    const w = this.w, c = this.base; c.width = c.height = S; const g = c.getContext('2d')!, n = 512, im = g.createImageData(n, n), d = im.data, L = (x: number, z: number) => w.height(x, z);
+    for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { const x = i * 2 - HALF + 1, z = j * 2 - HALF + 1, k = (j * n + i) * 4, cov = w.cover(x, z), sh = w.shore(x, z), cr = w.crop(x, z), hill = clamp((L(x - 3, z - 3) - L(x + 3, z + 3)) * .12, -.32, .32); let r = 158, G = 141, b = 98; r += (62 - r) * cov * .85; G += (82 - G) * cov * .85; b += (47 - b) * cov * .85; if (cr > .3) { r = 176; G = 164; b = 86; if ((i + (j >> 3) * 3) % 6 < 1) { r -= 26; G -= 20; b -= 14; } } const m = 1 + hill; r *= m; G *= m; b *= m; if (sh < .4) { const q = clamp((.4 - sh) / 3); r = 104 - 34 * q; G = 134 - 32 * q; b = 138 - 24 * q; } d[k] = r; d[k + 1] = G; d[k + 2] = b; d[k + 3] = 255; }
+    const t = document.createElement('canvas'); t.width = t.height = n; t.getContext('2d')!.putImageData(im, 0, 0); g.imageSmoothingQuality = 'high'; g.drawImage(t, 0, 0, S, S); g.lineCap = g.lineJoin = 'round';
+    for (const [wd, col] of [[5.5, 'rgba(52,40,24,.55)'], [3.2, '#dcc593']] as const) { g.lineWidth = wd; g.strokeStyle = col; for (const l of this.roads.line) { g.beginPath(); l.id.forEach((i, k) => { const p = this.roads.n[i]; g[k ? 'lineTo' : 'moveTo'](p[0] + HALF, p[1] + HALF); }); if (l.name === 'loop') g.closePath(); g.stroke(); } }
+  }
+  /** the way there along the tracks, refreshed now and then */
+  way(dt: number, x: number, z: number, to: Mark | null) { if ((this.t -= dt) > 0) return; this.t = 1.2; if (!to || Math.hypot(to.x - x, to.z - z) < 40) { this.route = []; return; } const p = this.roads.path(this.roads.near(x, z), this.roads.near(to.x, to.z)); const q = p.map(i => this.roads.n[i]); /* do not point back to a node already passed */ while (q.length > 2 && Math.hypot(q[1][0] - x, q[1][1] - z) < Math.hypot(q[1][0] - q[0][0], q[1][1] - q[0][1])) q.shift(); this.route = [...q, [to.x, to.z]]; }
+  private jeep(g: CanvasRenderingContext2D, k: number) { g.beginPath(); g.moveTo(0, -9 * k); g.lineTo(6.2 * k, 7 * k); g.lineTo(0, 3.6 * k); g.lineTo(-6.2 * k, 7 * k); g.closePath(); g.fillStyle = '#fff'; g.strokeStyle = 'rgba(0,0,0,.6)'; g.lineWidth = 1.6 * k; g.stroke(); g.fill(); }
+  /** round map beside the jeep, turned so that ahead is up */
+  mini(cv: HTMLCanvasElement, x: number, z: number, h: number, marks: Mark[], range = 120) {
+    const n = cv.width, g = cv.getContext('2d')!, k = n / 2 / range, k1 = n / 132; g.save(); g.clearRect(0, 0, n, n); g.beginPath(); g.arc(n / 2, n / 2, n / 2 - k1, 0, 7); g.clip(); g.fillStyle = '#4b4a33'; g.fillRect(0, 0, n, n); g.translate(n / 2, n * .56); g.rotate(-h); g.scale(k, k); g.translate(-x - HALF, -z - HALF); g.drawImage(this.base, 0, 0);
+    if (this.route.length > 1) { g.beginPath(); this.route.forEach((p, i) => g[i ? 'lineTo' : 'moveTo'](p[0] + HALF, p[1] + HALF)); g.strokeStyle = TONE.goal; g.lineWidth = 3.4 / k * k1; g.lineCap = g.lineJoin = 'round'; g.stroke(); }
+    for (const m of marks) if (m.r) { g.beginPath(); g.arc(m.x + HALF, m.z + HALF, m.r, 0, 7); g.fillStyle = 'rgba(240,176,79,.20)'; g.fill(); g.strokeStyle = TONE[m.tone ?? 'goal']; g.lineWidth = 1.6 / k * k1; g.stroke(); } g.restore();
+    const cx = n / 2, cy = n * .56, co = Math.cos(h), si = Math.sin(h), R = n / 2 - 7 * k1; for (const m of marks) { const dx = (m.x - x) * k, dz = (m.z - z) * k; let a = dx * co + dz * si, b = -dx * si + dz * co; const ex = cx + a - n / 2, ey = cy + b - n / 2, l = Math.hypot(ex, ey), out = l > R; if (out && m.tone === 'info') continue; if (m.r && !out) continue; if (out) { a = ex / l * R + n / 2 - cx; b = ey / l * R + n / 2 - cy; } g.beginPath(); g.arc(cx + a, cy + b, (out ? 4.6 : 4) * k1, 0, 7); g.fillStyle = TONE[m.tone ?? 'goal']; g.strokeStyle = 'rgba(0,0,0,.65)'; g.lineWidth = 1.6 * k1; g.stroke(); g.fill(); }
+    g.save(); g.translate(cx, cy); this.jeep(g, k1 * .82); g.restore(); const nx = n / 2 + Math.sin(-h) * (n / 2 - 9 * k1), ny = n / 2 - Math.cos(-h) * (n / 2 - 9 * k1); g.fillStyle = 'rgba(20,18,13,.75)'; g.beginPath(); g.arc(nx, ny, 7 * k1, 0, 7); g.fill(); g.fillStyle = '#f3ecdc'; g.font = `600 ${9.5 * k1}px system-ui,sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('N', nx, ny + .5); g.beginPath(); g.arc(n / 2, n / 2, n / 2 - k1, 0, 7); g.strokeStyle = 'rgba(243,236,220,.4)'; g.lineWidth = 1.6 * k1; g.stroke();
+  }
+  /** the whole reserve on one page */
+  page(cv: HTMLCanvasElement, x: number, z: number, h: number, marks: Mark[], known: string[]) {
+    const n = cv.width, g = cv.getContext('2d')!, k = n / S; g.imageSmoothingQuality = 'high'; g.drawImage(this.base, 0, 0, n, n); const X = (v: number) => (v + HALF) * k, fs = n / 40, put = (t: string, a: number, b: number, col: string, wt = 600) => { g.font = `${wt} ${fs}px "Segoe UI",Roboto,system-ui,sans-serif`; const wd = g.measureText(t).width / 2; a = clamp(a, wd + 6, n - wd - 6); g.textAlign = 'center'; g.lineWidth = fs * .28; g.strokeStyle = 'rgba(24,20,12,.8)'; g.lineJoin = 'round'; g.strokeText(t, a, b); g.fillStyle = col; g.fillText(t, a, b); };
+    if (this.route.length > 1) { g.beginPath(); this.route.forEach((p, i) => g[i ? 'lineTo' : 'moveTo'](X(p[0]), X(p[1]))); g.strokeStyle = TONE.goal; g.lineWidth = 3.5 * k; g.lineCap = g.lineJoin = 'round'; g.stroke(); }
+    for (const p of this.places) { const on = known.includes(p.id); g.beginPath(); g.arc(X(p.x), X(p.z), fs * .34, 0, 7); g.fillStyle = on ? '#f3ecdc' : 'rgba(243,236,220,.35)'; g.strokeStyle = 'rgba(24,20,12,.8)'; g.lineWidth = 2; g.stroke(); g.fill(); put(on ? p.name : '?', X(p.x), X(p.z) - fs * .75, on ? '#f3ecdc' : 'rgba(243,236,220,.7)', 500); }
+    for (const m of marks) { if (m.r) { g.beginPath(); g.arc(X(m.x), X(m.z), m.r * k, 0, 7); g.fillStyle = 'rgba(240,176,79,.22)'; g.fill(); g.strokeStyle = TONE[m.tone ?? 'goal']; g.lineWidth = 2; g.stroke(); } else { g.beginPath(); g.arc(X(m.x), X(m.z), fs * .42, 0, 7); g.fillStyle = TONE[m.tone ?? 'goal']; g.strokeStyle = 'rgba(24,20,12,.85)'; g.lineWidth = 2.4; g.stroke(); g.fill(); } put(m.label, X(m.x), X(m.z) + (m.r ? m.r * k + fs * 1.1 : fs * 1.5), TONE[m.tone ?? 'goal']); }
+    g.save(); g.translate(X(x), X(z)); g.rotate(h); this.jeep(g, n / 900); g.restore();
+  }
+}

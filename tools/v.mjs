@@ -1,0 +1,3 @@
+// named viewpoints for tools/shot.mjs
+export const cat=(leg,clip,t,az,d,h,fov=.62)=>`g.car.place(285);g.cat.jump(${leg});g.cat.mood='${clip==='rest'?'resting':clip==='stand'?'watch':'patrol'}';g.cat.wait=99;g.cat.wt={walk:0,run:0,stand:0,rest:0,rise:0};g.cat.wt['${clip}']=1;for(let i=0;i<${t};i++)g.cat.update(1/60,{p:[199,0,199],speed:0},[0,0,0]);const c=g.cat.p,y=g.cat.yaw,p=[c[0]+Math.sin(y+${az})*${d},c[1]+${h},c[2]+Math.cos(y+${az})*${d}];p[1]=Math.max(p[1],g.r.w.height(p[0],p[2])+.3);const q=[c[0]+Math.sin(y)*.55-p[0],c[1]+${clip==='rest'?.35:.62}-p[1],c[2]+Math.cos(y)*.55-p[2]],l=Math.hypot(...q);g.cam.update=()=>{};g.cam.look(p,q.map(v=>v/l),0,${fov},.2);g.frozen=1`;
+if(process.argv[2])console.log(cat(...process.argv.slice(2).map((v,i)=>i===1?v:+v)));

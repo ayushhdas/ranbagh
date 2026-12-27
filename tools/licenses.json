@@ -1,0 +1,586 @@
+[
+ {
+  "key": "jeep/jeepb",
+  "name": "Jeep",
+  "author": "DJMaesen",
+  "source": "https://sketchfab.com/3d-models/jeep-8dd9a0b3faa84aaa813431b44c716a6d",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "an/runTiger",
+  "name": "Running Tiger",
+  "author": "Amil (francescolima74)",
+  "source": "https://sketchfab.com/3d-models/running-tiger-fc2c7fd74dd04e39935803b884c77258",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "an/leoWalk",
+  "name": "Leopard001-walk01",
+  "author": "opiats",
+  "source": "https://sketchfab.com/3d-models/leopard001-walk01-29808a5a0cde43c893b69f4ba261b642",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "an/leoIdle",
+  "name": "Leopard001-idle01",
+  "author": "opiats",
+  "source": "https://sketchfab.com/3d-models/leopard001-idle01-c32f881208ce4a78a417bddd9f24a162",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "an/leoIdle2",
+  "name": "Leopard001-idle02",
+  "author": "opiats",
+  "source": "https://sketchfab.com/3d-models/leopard001-idle02-b43c4976643942688d2ed35a9c9a9c1b",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "cp/atap",
+  "name": "Atap (straw) house",
+  "author": "1catalogue",
+  "source": "https://sketchfab.com/3d-models/atap-straw-house-f6dc892674be4265b0151f1534bee511",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "cp/tentA",
+  "name": "Tent",
+  "author": "Musaev H.N.",
+  "source": "https://sketchfab.com/3d-models/tent-fa46028e8d3849399ba5271df07ed99c",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "cp/fireA",
+  "name": "Camp Fire",
+  "author": "JalenJacobson",
+  "source": "https://sketchfab.com/3d-models/camp-fire-b7967d9c16b64f2790b87e5ff8a80b52",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "cp/chairA",
+  "name": "Camping Chair",
+  "author": "lpfeffer",
+  "source": "https://sketchfab.com/3d-models/camping-chair-46b592f41c1f441ca19faadd2b4bb90a",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "island_tree_01",
+  "name": "Island Tree 01",
+  "author": "Rob Tuytel, Rico Cilliers",
+  "source": "https://polyhaven.com/a/island_tree_01",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "island_tree_02",
+  "name": "Island Tree 02",
+  "author": "Rob Tuytel, Rico Cilliers",
+  "source": "https://polyhaven.com/a/island_tree_02",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "tree_small_02",
+  "name": "Tree Small 02",
+  "author": "Rico Cilliers",
+  "source": "https://polyhaven.com/a/tree_small_02",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "jacaranda_tree",
+  "name": "Jacaranda Tree",
+  "author": "Rob Tuytel, Rico Cilliers",
+  "source": "https://polyhaven.com/a/jacaranda_tree",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "searsia_lucida",
+  "name": "Searsia Lucida",
+  "author": "James Ray Cock, Jenelle van Heerden",
+  "source": "https://polyhaven.com/a/searsia_lucida",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "searsia_burchellii",
+  "name": "Searsia Burchellii",
+  "author": "James Ray Cock, Jenelle van Heerden",
+  "source": "https://polyhaven.com/a/searsia_burchellii",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "didelta_spinosa",
+  "name": "Didelta Spinosa",
+  "author": "Jenelle van Heerden",
+  "source": "https://polyhaven.com/a/didelta_spinosa",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "grass_medium_01",
+  "name": "Grass Medium 01",
+  "author": "Rob Tuytel, Rico Cilliers",
+  "source": "https://polyhaven.com/a/grass_medium_01",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "grass_medium_02",
+  "name": "Grass Medium 02",
+  "author": "Rico Cilliers",
+  "source": "https://polyhaven.com/a/grass_medium_02",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "wild_rooibos_bush",
+  "name": "Wild Rooibos Bush",
+  "author": "James Ray Cock, Jenelle van Heerden",
+  "source": "https://polyhaven.com/a/wild_rooibos_bush",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "dry_branches_medium_01",
+  "name": "Dry Branches Medium 01",
+  "author": "Rico Cilliers",
+  "source": "https://polyhaven.com/a/dry_branches_medium_01",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "namaqualand_boulder_02",
+  "name": "Namaqualand Boulder 02",
+  "author": "Greg Zaal, Rico Cilliers",
+  "source": "https://polyhaven.com/a/namaqualand_boulder_02",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "namaqualand_boulder_04",
+  "name": "Namaqualand Boulder 04",
+  "author": "Jenelle van Heerden",
+  "source": "https://polyhaven.com/a/namaqualand_boulder_04",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "dead_tree_trunk_02",
+  "name": "Dead Tree Trunk 02",
+  "author": "Jenelle van Heerden, Rico Cilliers",
+  "source": "https://polyhaven.com/a/dead_tree_trunk_02",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "wooden_picnic_table",
+  "name": "Wooden Picnic Table",
+  "author": "Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/wooden_picnic_table",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "wooden_crate_02",
+  "name": "Wooden Crate 02",
+  "author": "James Ray Cock, Jurita Burger",
+  "source": "https://polyhaven.com/a/wooden_crate_02",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "old_military_crate",
+  "name": "Old Military Crate",
+  "author": "Jack Mavar",
+  "source": "https://polyhaven.com/a/old_military_crate",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "metal_jerrycan_green",
+  "name": "Metal Jerrycan Green",
+  "author": "Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/metal_jerrycan_green",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "Lantern_01",
+  "name": "Lantern 01",
+  "author": "Rajil Jose Macatangay",
+  "source": "https://polyhaven.com/a/Lantern_01",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "standing_chalkboard_01",
+  "name": "Standing Chalkboard 01",
+  "author": "ParzivalCG",
+  "source": "https://polyhaven.com/a/standing_chalkboard_01",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "Barrel_02",
+  "name": "Barrel 02",
+  "author": "Jorge Camacho",
+  "source": "https://polyhaven.com/a/Barrel_02",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "metal_toolbox",
+  "name": "Metal Toolbox",
+  "author": "Mateusz Sadek",
+  "source": "https://polyhaven.com/a/metal_toolbox",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "old_tyre",
+  "name": "Old Tyre",
+  "author": "MP",
+  "source": "https://polyhaven.com/a/old_tyre",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "wooden_bucket_01",
+  "name": "Wooden Bucket 01",
+  "author": "James Ray Cock",
+  "source": "https://polyhaven.com/a/wooden_bucket_01",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "brass_pot_02",
+  "name": "Brass Pot 02",
+  "author": "Rico Cilliers",
+  "source": "https://polyhaven.com/a/brass_pot_02",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "folding_wooden_stool",
+  "name": "Folding Wooden Stool",
+  "author": "Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/folding_wooden_stool",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "wicker_basket_01",
+  "name": "Wicker Basket 01",
+  "author": "Kuutti Siitonen",
+  "source": "https://polyhaven.com/a/wicker_basket_01",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "tea_set_01",
+  "name": "Tea Set 01",
+  "author": "James Ray Cock, Rico Cilliers, Jurita Burger",
+  "source": "https://polyhaven.com/a/tea_set_01",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "Camera_01",
+  "name": "Camera 01",
+  "author": "Rajil Jose Macatangay",
+  "source": "https://polyhaven.com/a/Camera_01",
+  "license": "CC0 1.0",
+  "type": "model"
+ },
+ {
+  "key": "dry_decay_leaves",
+  "name": "Dry Decay Leaves",
+  "author": "Amal Kumar",
+  "source": "https://polyhaven.com/a/dry_decay_leaves",
+  "license": "CC0 1.0",
+  "type": "texture"
+ },
+ {
+  "key": "forest_leaves_04",
+  "name": "Forest Leaves 04",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/forest_leaves_04",
+  "license": "CC0 1.0",
+  "type": "texture"
+ },
+ {
+  "key": "withered_grass",
+  "name": "Withered Grass",
+  "author": "Charlotte Baglioni",
+  "source": "https://polyhaven.com/a/withered_grass",
+  "license": "CC0 1.0",
+  "type": "texture"
+ },
+ {
+  "key": "dirt_floor",
+  "name": "Dirt Floor",
+  "author": "eye-candy.xyz",
+  "source": "https://polyhaven.com/a/dirt_floor",
+  "license": "CC0 1.0",
+  "type": "texture"
+ },
+ {
+  "key": "brown_mud_dry",
+  "name": "Brown Mud Dry",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/brown_mud_dry",
+  "license": "CC0 1.0",
+  "type": "texture"
+ },
+ {
+  "key": "mud_cracked_dry_03",
+  "name": "Mud Cracked Dry 03",
+  "author": "Dario Barresi, Dimitrios Savva",
+  "source": "https://polyhaven.com/a/mud_cracked_dry_03",
+  "license": "CC0 1.0",
+  "type": "texture"
+ },
+ {
+  "key": "rock_boulder_dry",
+  "name": "Rock Boulder Dry",
+  "author": "Dimitrios Savva, Rico Cilliers",
+  "source": "https://polyhaven.com/a/rock_boulder_dry",
+  "license": "CC0 1.0",
+  "type": "texture"
+ },
+ {
+  "key": "qwantani_morning_puresky",
+  "name": "Qwantani Morning (Pure Sky)",
+  "author": "Jarod Guest",
+  "source": "https://polyhaven.com/a/qwantani_morning_puresky",
+  "license": "CC0 1.0",
+  "type": "hdri"
+ },
+ {
+  "key": "syferfontein_18d_clear_puresky",
+  "name": "Syferfontein 18d Clear (Pure Sky)",
+  "author": "Greg Zaal, Jarod Guest",
+  "source": "https://polyhaven.com/a/syferfontein_18d_clear_puresky",
+  "license": "CC0 1.0",
+  "type": "hdri"
+ },
+ {
+  "key": "kloofendal_28d_misty_puresky",
+  "name": "Kloofendal 28d Misty (Pure Sky)",
+  "author": "Greg Zaal, Jenelle van Heerden",
+  "source": "https://polyhaven.com/a/kloofendal_28d_misty_puresky",
+  "license": "CC0 1.0",
+  "type": "hdri"
+ },
+ {
+  "key": "hilly_terrain_01_puresky",
+  "name": "Hilly Terrain 01 (Pure Sky)",
+  "author": "Jarod Guest, Sergej Majboroda",
+  "source": "https://polyhaven.com/a/hilly_terrain_01_puresky",
+  "license": "CC0 1.0",
+  "type": "hdri"
+ },
+ {
+  "key": "rb/rocketbox",
+  "name": "Rocketbox avatars and animations (15 people, 42 movements)",
+  "author": "Microsoft",
+  "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "license": "MIT, copyright (c) 2020 Microsoft; full text in licenses/microsoft-rocketbox-MIT.txt",
+  "type": "model"
+ },
+ {
+  "key": "wl/buck2",
+  "name": "Little Buck 2.0",
+  "author": "TheCaitasaurus",
+  "source": "https://sketchfab.com/3d-models/little-buck-20-339b8902625e4f458882aeb764ecfb0c",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/gazelle",
+  "name": "Gazelle",
+  "author": "hendrikReyneke",
+  "source": "https://sketchfab.com/3d-models/gazelle-4afbf4bd95764e32b8a29168cb2549da",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/h_warthog",
+  "name": "Warthog",
+  "author": "hendrikReyneke",
+  "source": "https://sketchfab.com/3d-models/warthog-77208f9196744bee8c2326ff3217c55c",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/h_buffalo",
+  "name": "Buffalo",
+  "author": "hendrikReyneke",
+  "source": "https://sketchfab.com/3d-models/buffalo-14d376df3070448ba82e423c2392057b",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/macaque",
+  "name": "Realsitic Monkey",
+  "author": "TdoubleU8",
+  "source": "https://sketchfab.com/3d-models/realsitic-monkey-50e4b1da03494429b1265fc095f2c530",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/gator",
+  "name": "American Alligator - Blender File",
+  "author": "Jeremy E. Grayson",
+  "source": "https://sketchfab.com/3d-models/american-alligator-blender-file-9da4203cf820465eb9499df27b84c027",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/bearA",
+  "name": "Bear",
+  "author": "Nyilonelycompany",
+  "source": "https://sketchfab.com/3d-models/bear-ce0d5eb86cf5459bb6bd20244cb44b27",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/peahen",
+  "name": "Павлин яванский самка | Green peafowl female",
+  "author": "darwinmuseum.ru",
+  "source": "https://sketchfab.com/3d-models/green-peafowl-female-96132a1208674c6998791cf102abda4d",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/ele_cycle",
+  "name": "Elephant CYCLE",
+  "author": "exegetpro",
+  "source": "https://sketchfab.com/3d-models/elephant-cycle-50e17ba5c2dc4e3d9ed0effc7d2f9fd5",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/ele_calf2",
+  "name": "Baby Elephant",
+  "author": "Marco_Kueng",
+  "source": "https://sketchfab.com/3d-models/baby-elephant-587a3126c032440e887de425c37e095b",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/rhino_grem",
+  "name": "Rhino Animation Walk",
+  "author": "GremorySaiyan",
+  "source": "https://sketchfab.com/3d-models/rhino-animation-walk-a915d9179fe6422b9d669a3a0d726b8e",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/eagle",
+  "name": "animated EAGLE",
+  "author": "Asim3d",
+  "source": "https://sketchfab.com/3d-models/animated-eagle-8fb150270adb45aa9653e857f3fa351b",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/opi_att",
+  "name": "Leopard001-attack03",
+  "author": "opiats",
+  "source": "https://sketchfab.com/3d-models/leopard001-attack03-0d9cce56f413419fbf01b691f6bf4dfa",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/rigby",
+  "name": "DAE -  Rigby Hunting Rifle - Game Ready Asset",
+  "author": "Martijn",
+  "source": "https://sketchfab.com/3d-models/dae-rigby-hunting-rifle-game-ready-asset-e77855f0c3ea4340a4d67a4ece4b87ac",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/tower",
+  "name": "Watchtower",
+  "author": "Lodgelus",
+  "source": "https://sketchfab.com/3d-models/watchtower-2002d8e77b6b4919bf246c599a0c7aa2",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/bridge",
+  "name": "Wooden Bridge Pack",
+  "author": "padmadev_designs",
+  "source": "https://sketchfab.com/3d-models/wooden-bridge-pack-bbcda64fe4fa4af29edf096c6e039ae2",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/temple",
+  "name": "Old Ruined Temple",
+  "author": "Muhammet Gündel",
+  "source": "https://sketchfab.com/3d-models/old-ruined-temple-bb2b2cc8db1f4fb49917b0eb8cb83977",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/temples",
+  "name": "Indian Temples",
+  "author": "yanix",
+  "source": "https://sketchfab.com/3d-models/indian-temples-12b72dbe488f4800a080d352c724247f",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/khmer",
+  "name": "Ruin Ancient Temple - Khmer Architecture A 05",
+  "author": "Mega 3D",
+  "source": "https://sketchfab.com/3d-models/ruin-ancient-temple-khmer-architecture-a-05-26378463180d4dc1848dc0d758850d66",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/motor",
+  "name": "Rusty Motorbike",
+  "author": "cansuaydin",
+  "source": "https://sketchfab.com/3d-models/rusty-motorbike-2633c99a142a4f7eafbdfaa2328d9041",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "wl/bamboo2",
+  "name": "Bamboo",
+  "author": "arthur",
+  "source": "https://sketchfab.com/3d-models/bamboo-b2e6f889630e4ab593376a151836a3e1",
+  "license": "CC-BY 4.0",
+  "type": "model"
+ },
+ {
+  "key": "code/astcenc",
+  "name": "astc-encoder 5.3.0 (texture decoder part)",
+  "author": "Arm Limited",
+  "source": "https://github.com/ARM-software/astc-encoder",
+  "license": "Apache License 2.0, full text in licenses/astc-encoder-Apache-2.0.txt",
+  "type": "code"
+ },
+ {
+  "key": "code/lzmadec",
+  "name": "LzmaDec (LZMA SDK)",
+  "author": "Igor Pavlov",
+  "source": "https://github.com/ip7z/7zip/blob/main/C/LzmaDec.c",
+  "license": "Public domain",
+  "type": "code"
+ }
+]

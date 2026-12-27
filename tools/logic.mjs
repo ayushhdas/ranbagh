@@ -1,0 +1,20 @@
+// Plays the rules without drawing: a full lap on autopilot, reverse, a crash, then six minutes of the tigress. node tools/logic.mjs
+import {launch} from './browser.mjs';import {serve} from './static.mjs';
+const s=await serve([['/',(process.env.SITE||'dist')+'/']],8112),b=await launch(),p=await b.newPage({viewport:{width:640,height:400}});p.on('pageerror',e=>console.log('[pageerror]',e.message.slice(0,900)));p.on('console',m=>{if(m.type()==='error')console.log('[error]',m.text().slice(0,300),m.location().url)});
+await p.goto('http://localhost:8112/index.html?manual&out=320x200&scale=.5');await p.waitForFunction('window.__g&&window.__g.ready',null,{timeout:90000});
+const R=await p.evaluate(()=>{const g=window.__g,c=g.car,w=g.r.w,T=w.j.track,o={},dt=1/60;const S=(n,i)=>{for(let k=0;k<n;k++)c.update(dt,i)},far={p:[999,0,999],speed:0,rpm:700};const nan=()=>[...c.p,...c.q,...c.v].some(x=>!isFinite(x));
+ c.place(4);S(180,{steer:0,gas:0,brake:0});o.rest={v:+c.speed.toFixed(3),clear:+(c.p[1]-w.height(c.p[0],c.p[2])).toFixed(3),ext:c.wheels.map(x=>+x.ext.toFixed(3)),up:+(1-2*(c.q[0]**2+c.q[2]**2)).toFixed(3)};const a=[...c.p];S(600,{steer:0,gas:0,brake:0});o.creep=+Math.hypot(c.p[0]-a[0],c.p[2]-a[2]).toFixed(3);
+ let t=0;while(c.speed<11&&t<30){c.update(dt,g.pilot.call(g));t+=dt}o.to40=+t.toFixed(1);
+ // lap
+ c.place(4);let time=0,mx=0,off=0,hits=0,prev=4,prog=0,air=0,tilt=1,slow=0;while(prog<T.length&&time<400){const u=g.pilot();c.update(dt,u);time+=dt;mx=Math.max(mx,c.speed);const[i,d]=w.trackAt(c.p[0],c.p[2]);let e=i-prev;if(e<-T.length/2)e+=T.length;if(e>T.length/2)e-=T.length;prog+=e;prev=i;off=Math.max(off,d);if(c.hit>1)hits++;air=Math.max(air,c.air);const up=1-2*(c.q[0]**2+c.q[2]**2);tilt=Math.min(tilt,up);if(c.speed<1&&time>5)slow++;if(nan()){o.nan=time;break}}
+ o.lap={time:+time.toFixed(1),prog,len:T.length,vmaxKmh:+(mx*3.6).toFixed(1),offM:+off.toFixed(2),hits,airS:+air.toFixed(2),tilt:+tilt.toFixed(3),slow};
+ // flat out, then brake
+ c.place(300);S(120,{steer:0,gas:0,brake:0});let q=0;for(;q<12;q+=dt){const u=g.pilot();u.gas=1;u.brake=0;c.update(dt,u)}o.flat=+(c.speed*3.6).toFixed(1);const v0=c.speed,p0=[...c.p];q=0;while(c.speed>.3&&q<12){c.update(dt,{steer:0,gas:0,brake:1});q+=dt}o.brake={from:+(v0*3.6).toFixed(0),m:+Math.hypot(c.p[0]-p0[0],c.p[2]-p0[2]).toFixed(1),s:+q.toFixed(2)};
+ S(120,{steer:0,gas:0,brake:1});o.reverse=+(c.speed*3.6).toFixed(1);S(150,{steer:0,gas:1,brake:0});o.forwardAgain=+(c.speed*3.6).toFixed(1);
+ // drive at a tree
+ let tr=null,bd=1e9;for(let x=-150;x<-60;x+=3)for(let z=-60;z<60;z+=3)w.near(x,z,k=>{if(k[3]===1&&k[2]>.25){const[,d]=w.trackAt(k[0],k[1]);if(d>6&&d<bd){bd=d;tr=[...k]}}});if(tr){const[i]=w.trackAt(tr[0],tr[1]),h=Math.atan2(tr[0]-T[i][0],-(tr[1]-T[i][1]));c.place(i);c.q=[0,Math.sin(-h/2),0,Math.cos(-h/2)];let mh=0;for(let k=0;k<300;k++){c.update(dt,{steer:0,gas:1,brake:0});mh=Math.max(mh,c.hit)}o.crash={r:+tr[2].toFixed(2),hit:+mh.toFixed(1),dist:+Math.hypot(c.p[0]-tr[0],c.p[2]-tr[1]).toFixed(2),v:+c.speed.toFixed(2),nan:nan()}}
+ // tigress alone
+ const k=g.cat;const log=[];let m='';let tm=0,inTree=0,pd=1e9;for(;tm<460;tm+=dt){k.update(dt,far,[999,0,999]);if(k.mood!==m){m=k.mood;log.push(`${tm.toFixed(0)}s ${m} (${k.p[0].toFixed(0)},${k.p[2].toFixed(0)})`)}w.near(k.p[0],k.p[2],r=>{if(r[3]===1&&Math.hypot(r[0]-k.p[0],r[1]-k.p[2])<r[2])inTree++});pd=Math.min(pd,Math.hypot(k.p[0]-92,k.p[2]+78))}o.cat=log;o.catInTree=inTree;o.catPond=+pd.toFixed(1);
+ // approach fast, then approach gently
+ k.jump(5);k.mood='patrol';k.fear=0;const run=(sp,n)=>{const L=[];let mm='';const f={p:[k.p[0]+40,0,k.p[2]],speed:sp,rpm:2000};for(let i=0;i<n;i++){const dx=k.p[0]-f.p[0],dz=k.p[2]-f.p[2],d=Math.hypot(dx,dz);if(d>8){f.p[0]+=dx/d*sp*dt;f.p[2]+=dz/d*sp*dt}else f.speed=0;k.update(dt,f,[f.p[0],2,f.p[2]]);if(k.mood!==mm){mm=k.mood;L.push(`${(i*dt).toFixed(1)}s ${mm} d${d.toFixed(0)} fear${k.fear.toFixed(2)} v${k.speed.toFixed(1)}`)}}return L};o.fast=run(11,1500);k.jump(5);k.mood='patrol';k.fear=0;o.slow=run(2.2,1800);
+ return o});console.log(JSON.stringify(R,null,1));await b.close();s.close();

@@ -1,0 +1,148 @@
+# Third-party assets used in Ranbagh
+
+- **Jeep** by DJMaesen. CC-BY 4.0. https://sketchfab.com/3d-models/jeep-8dd9a0b3faa84aaa813431b44c716a6d (changed: repainted, simplified, relit)
+- **Running Tiger** by Amil (francescolima74). CC-BY 4.0. https://sketchfab.com/3d-models/running-tiger-fc2c7fd74dd04e39935803b884c77258 (changed: coat recoloured, re-timed)
+- **Leopard001-walk01** by opiats. CC-BY 4.0. https://sketchfab.com/3d-models/leopard001-walk01-29808a5a0cde43c893b69f4ba261b642 (changed: only the walking movement, transferred to the tiger)
+- **Leopard001-idle01** by opiats. CC-BY 4.0. https://sketchfab.com/3d-models/leopard001-idle01-c32f881208ce4a78a417bddd9f24a162 (changed: only the lying movement, transferred to the tiger)
+- **Leopard001-idle02** by opiats. CC-BY 4.0. https://sketchfab.com/3d-models/leopard001-idle02-b43c4976643942688d2ed35a9c9a9c1b (changed: only the getting-up movement, transferred to the tiger)
+- **Atap (straw) house** by 1catalogue. CC-BY 4.0. https://sketchfab.com/3d-models/atap-straw-house-f6dc892674be4265b0151f1534bee511 (changed: simplified, re-lit)
+- **Tent** by Musaev H.N.. CC-BY 4.0. https://sketchfab.com/3d-models/tent-fa46028e8d3849399ba5271df07ed99c (changed: simplified, re-lit)
+- **Camp Fire** by JalenJacobson. CC-BY 4.0. https://sketchfab.com/3d-models/camp-fire-b7967d9c16b64f2790b87e5ff8a80b52 (changed: simplified, re-lit)
+- **Camping Chair** by lpfeffer. CC-BY 4.0. https://sketchfab.com/3d-models/camping-chair-46b592f41c1f441ca19faadd2b4bb90a (changed: simplified, re-lit)
+- **Island Tree 01** by Rob Tuytel, Rico Cilliers. CC0 1.0. https://polyhaven.com/a/island_tree_01
+- **Island Tree 02** by Rob Tuytel, Rico Cilliers. CC0 1.0. https://polyhaven.com/a/island_tree_02
+- **Tree Small 02** by Rico Cilliers. CC0 1.0. https://polyhaven.com/a/tree_small_02
+- **Jacaranda Tree** by Rob Tuytel, Rico Cilliers. CC0 1.0. https://polyhaven.com/a/jacaranda_tree
+- **Searsia Lucida** by James Ray Cock, Jenelle van Heerden. CC0 1.0. https://polyhaven.com/a/searsia_lucida
+- **Searsia Burchellii** by James Ray Cock, Jenelle van Heerden. CC0 1.0. https://polyhaven.com/a/searsia_burchellii
+- **Didelta Spinosa** by Jenelle van Heerden. CC0 1.0. https://polyhaven.com/a/didelta_spinosa
+- **Grass Medium 01** by Rob Tuytel, Rico Cilliers. CC0 1.0. https://polyhaven.com/a/grass_medium_01
+- **Grass Medium 02** by Rico Cilliers. CC0 1.0. https://polyhaven.com/a/grass_medium_02
+- **Dry Branches Medium 01** by Rico Cilliers. CC0 1.0. https://polyhaven.com/a/dry_branches_medium_01
+- **Namaqualand Boulder 02** by Greg Zaal, Rico Cilliers. CC0 1.0. https://polyhaven.com/a/namaqualand_boulder_02
+- **Namaqualand Boulder 04** by Jenelle van Heerden. CC0 1.0. https://polyhaven.com/a/namaqualand_boulder_04
+- **Dead Tree Trunk 02** by Jenelle van Heerden, Rico Cilliers. CC0 1.0. https://polyhaven.com/a/dead_tree_trunk_02
+- **Wooden Picnic Table** by Ulan Cabanilla. CC0 1.0. https://polyhaven.com/a/wooden_picnic_table
+- **Wooden Crate 02** by James Ray Cock, Jurita Burger. CC0 1.0. https://polyhaven.com/a/wooden_crate_02
+- **Old Military Crate** by Jack Mavar. CC0 1.0. https://polyhaven.com/a/old_military_crate
+- **Metal Jerrycan Green** by Ulan Cabanilla. CC0 1.0. https://polyhaven.com/a/metal_jerrycan_green
+- **Lantern 01** by Rajil Jose Macatangay. CC0 1.0. https://polyhaven.com/a/Lantern_01
+- **Standing Chalkboard 01** by ParzivalCG. CC0 1.0. https://polyhaven.com/a/standing_chalkboard_01
+- **Barrel 02** by Jorge Camacho. CC0 1.0. https://polyhaven.com/a/Barrel_02
+- **Metal Toolbox** by Mateusz Sadek. CC0 1.0. https://polyhaven.com/a/metal_toolbox
+- **Old Tyre** by MP. CC0 1.0. https://polyhaven.com/a/old_tyre
+- **Wooden Bucket 01** by James Ray Cock. CC0 1.0. https://polyhaven.com/a/wooden_bucket_01
+- **Brass Pot 02** by Rico Cilliers. CC0 1.0. https://polyhaven.com/a/brass_pot_02
+- **Folding Wooden Stool** by Ulan Cabanilla. CC0 1.0. https://polyhaven.com/a/folding_wooden_stool
+- **Wicker Basket 01** by Kuutti Siitonen. CC0 1.0. https://polyhaven.com/a/wicker_basket_01
+- **Tea Set 01** by James Ray Cock, Rico Cilliers, Jurita Burger. CC0 1.0. https://polyhaven.com/a/tea_set_01
+- **Camera 01** by Rajil Jose Macatangay. CC0 1.0. https://polyhaven.com/a/Camera_01
+- **Dry Decay Leaves** by Amal Kumar. CC0 1.0. https://polyhaven.com/a/dry_decay_leaves
+- **Withered Grass** by Charlotte Baglioni. CC0 1.0. https://polyhaven.com/a/withered_grass
+- **Dirt Floor** by eye-candy.xyz. CC0 1.0. https://polyhaven.com/a/dirt_floor
+- **Brown Mud Dry** by Rob Tuytel. CC0 1.0. https://polyhaven.com/a/brown_mud_dry
+- **Mud Cracked Dry 03** by Dario Barresi, Dimitrios Savva. CC0 1.0. https://polyhaven.com/a/mud_cracked_dry_03
+- **Rock Boulder Dry** by Dimitrios Savva, Rico Cilliers. CC0 1.0. https://polyhaven.com/a/rock_boulder_dry
+- **Qwantani Morning (Pure Sky)** by Jarod Guest. CC0 1.0. https://polyhaven.com/a/qwantani_morning_puresky
+- **Rocketbox avatars and animations (15 people, 42 movements)** by Microsoft. MIT, copyright (c) 2020 Microsoft; full text in licenses/microsoft-rocketbox-MIT.txt. https://github.com/microsoft/Microsoft-Rocketbox (changed: simplified, re-lit; the guard’s uniform recoloured and its badges removed)
+- **Little Buck 2.0** by TheCaitasaurus. CC-BY 4.0. https://sketchfab.com/3d-models/little-buck-20-339b8902625e4f458882aeb764ecfb0c (changed: reshaped, re-rigged and repainted as chital and nilgai)
+- **Gazelle** by hendrikReyneke. CC-BY 4.0. https://sketchfab.com/3d-models/gazelle-4afbf4bd95764e32b8a29168cb2549da (changed: re-rigged, repainted as chital hinds and chinkara)
+- **Warthog** by hendrikReyneke. CC-BY 4.0. https://sketchfab.com/3d-models/warthog-77208f9196744bee8c2326ff3217c55c (changed: reshaped, re-rigged, repainted as wild boar)
+- **Buffalo** by hendrikReyneke. CC-BY 4.0. https://sketchfab.com/3d-models/buffalo-14d376df3070448ba82e423c2392057b (changed: reshaped, re-rigged, repainted as gaur)
+- **Realsitic Monkey** by TdoubleU8. CC-BY 4.0. https://sketchfab.com/3d-models/realsitic-monkey-50e4b1da03494429b1265fc095f2c530 (changed: simplified, repainted)
+- **American Alligator - Blender File** by Jeremy E. Grayson. CC-BY 4.0. https://sketchfab.com/3d-models/american-alligator-blender-file-9da4203cf820465eb9499df27b84c027 (changed: reshaped, repainted as a mugger crocodile)
+- **Bear** by Nyilonelycompany. CC-BY 4.0. https://sketchfab.com/3d-models/bear-ce0d5eb86cf5459bb6bd20244cb44b27 (changed: re-rigged, repainted as a sloth bear)
+- **Павлин яванский самка | Green peafowl female** by darwinmuseum.ru. CC-BY 4.0. https://sketchfab.com/3d-models/green-peafowl-female-96132a1208674c6998791cf102abda4d (changed: re-rigged; repainted with a stretched train for the peacock)
+- **Elephant CYCLE** by exegetpro. CC-BY 4.0. https://sketchfab.com/3d-models/elephant-cycle-50e17ba5c2dc4e3d9ed0effc7d2f9fd5 (changed: simplified, repainted; standing and feeding movements added)
+- **Baby Elephant** by Marco_Kueng. CC-BY 4.0. https://sketchfab.com/3d-models/baby-elephant-587a3126c032440e887de425c37e095b (changed: simplified, repainted)
+- **Rhino Animation Walk** by GremorySaiyan. CC-BY 4.0. https://sketchfab.com/3d-models/rhino-animation-walk-a915d9179fe6422b9d669a3a0d726b8e (changed: simplified, repainted)
+- **animated EAGLE** by Asim3d. CC-BY 4.0. https://sketchfab.com/3d-models/animated-eagle-8fb150270adb45aa9653e857f3fa351b (changed: repainted and reshaped as a vulture)
+- **Leopard001-attack03** by opiats. CC-BY 4.0. https://sketchfab.com/3d-models/leopard001-attack03-0d9cce56f413419fbf01b691f6bf4dfa (changed: only the attack movement)
+- **DAE -  Rigby Hunting Rifle - Game Ready Asset** by Martijn. CC-BY 4.0. https://sketchfab.com/3d-models/dae-rigby-hunting-rifle-game-ready-asset-e77855f0c3ea4340a4d67a4ece4b87ac (changed: simplified, rescaled)
+- **Watchtower** by Lodgelus. CC-BY 4.0. https://sketchfab.com/3d-models/watchtower-2002d8e77b6b4919bf246c599a0c7aa2 (changed: simplified, re-lit)
+- **Wooden Bridge Pack** by padmadev_designs. CC-BY 4.0. https://sketchfab.com/3d-models/wooden-bridge-pack-bbcda64fe4fa4af29edf096c6e039ae2 (changed: one bridge from the pack, extended, re-lit)
+- **Old Ruined Temple** by Muhammet Gündel. CC-BY 4.0. https://sketchfab.com/3d-models/old-ruined-temple-bb2b2cc8db1f4fb49917b0eb8cb83977 (changed: simplified, re-lit, used for the shrine)
+- **Indian Temples** by yanix. CC-BY 4.0. https://sketchfab.com/3d-models/indian-temples-12b72dbe488f4800a080d352c724247f (changed: simplified, re-lit, partly buried)
+- **Ruin Ancient Temple - Khmer Architecture A 05** by Mega 3D. CC-BY 4.0. https://sketchfab.com/3d-models/ruin-ancient-temple-khmer-architecture-a-05-26378463180d4dc1848dc0d758850d66 (changed: re-lit)
+- **Rusty Motorbike** by cansuaydin. CC-BY 4.0. https://sketchfab.com/3d-models/rusty-motorbike-2633c99a142a4f7eafbdfaa2328d9041 (changed: simplified, rescaled)
+- **Bamboo** by arthur. CC-BY 4.0. https://sketchfab.com/3d-models/bamboo-b2e6f889630e4ab593376a151836a3e1 (changed: simplified, re-lit)
+- **astc-encoder 5.3.0 (texture decoder part)** by Arm Limited. Apache License 2.0, full text in licenses/astc-encoder-Apache-2.0.txt. https://github.com/ARM-software/astc-encoder (changed: compiled for browsers, decoder only)
+- **LzmaDec (LZMA SDK)** by Igor Pavlov. Public domain. https://github.com/ip7z/7zip/blob/main/C/LzmaDec.c (changed: compiled for browsers)
+
+Everything was converted, simplified and re-lit for real-time use.
+
+## Recordings
+
+- **Chital (Axis axis)** by Eduardo Luis Beltrocco. CC-BY 4.0. https://www.inaturalist.org/observations/161654257
+- **Elephant (Loxodonta africana)** by Tuoichen. CC-BY 4.0. https://www.inaturalist.org/observations/48825579
+- **Elephant-Grognement.aif** by roubignolle. CC-BY 3.0. https://freesound.org/s/35142/
+- **Leopard's Cough Isolated.wav** by drobiumdesign. CC-BY 3.0. https://freesound.org/s/346402/
+- **Barking deer (Muntiacus vaginalis)** by P Jeganathan. CC-BY 4.0. https://www.inaturalist.org/observations/198816026
+- **Barking deer (Muntiacus vaginalis)** by Arbor Chetia. CC-BY 4.0. https://www.inaturalist.org/observations/292336419
+- **20080728.peacock.wav** by dobroide. CC-BY 3.0. https://freesound.org/s/59186/
+- **Pavo real 01.wav** by FestaCienciaTecnologia. CC-BY 3.0. https://freesound.org/s/195942/
+- **Sambar deer (Rusa unicolor)** by an iNaturalist observer. CC0 1.0. https://www.inaturalist.org/observations/97041471
+- **tiger roards at zoo - edit.wav** by jeremywen. CC-BY 3.0. https://freesound.org/s/347258/
+- **Angry tiger** by schots (Wikimedia Commons). CC0 1.0. https://commons.wikimedia.org/wiki/File:439280_schots_angry-tiger.wav
+- **Elephant voice, trumpeting** by Info-farmer (Wikimedia Commons). CC0 1.0. https://commons.wikimedia.org/wiki/File:Elephant_voice_-_trumpeting.ogg
+- **Inside a car at 80 km/h** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/3098.mp3
+- **Barbet (Psilopogon zeylanicus)** by Jonathan Henshaw. CC-BY 4.0. https://www.inaturalist.org/observations/244101873
+- **Forest in Kerala (Centropus sinensis)** by Ashwin A. CC-BY 4.0. https://www.inaturalist.org/observations/262232614
+- **Grey francolin (Ortygornis pondicerianus)** by Hopeland. CC-BY 4.0. https://www.inaturalist.org/observations/94394949
+- **Common hawk-cuckoo (Hierococcyx varius)** by Riyan Konkath. CC-BY 4.0. https://www.inaturalist.org/observations/374012875
+- **Hornbill (Ocyceros birostris)** by Jono. CC-BY 4.0. https://www.inaturalist.org/observations/246099748
+- **Junglefowl (Gallus gallus)** by an iNaturalist observer. CC0 1.0. https://www.inaturalist.org/observations/261891862
+- **Asian koel (Eudynamys scolopaceus)** by Ana Ka'ahanui. CC-BY 4.0. https://www.inaturalist.org/observations/191528570
+- **Red-wattled lapwing (Vanellus indicus)** by an iNaturalist observer. CC0 1.0. https://www.inaturalist.org/observations/305796962
+- **Leaves, branches and grass 1** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/1811.mp3
+- **Leaves, branches and grass 2** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/1812.mp3
+- **Leaves, branches and grass 3** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/1813.mp3
+- **Leaves, branches and grass 4** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/1814.mp3
+- **Leaves, branches and grass 5** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/1815.mp3
+- **Leaves, branches and grass 6** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/1816.mp3
+- **Dry twigs** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/1301.mp3
+- **Volkswagen Golf II 1.6 Diesel Exterior Engine Multiple Gas Pressing Mono.wav** by Soundholder. CC-BY 3.0. https://freesound.org/s/425860/
+- **Old car horn** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/0255.mp3
+- **Car Door Open and Close 01.wav** by DCPoke. CC0 1.0. https://freesound.org/s/387983/
+- **Car Accident with Squeal and Crash** by HoBoTrails. CC0 1.0. https://freesound.org/s/426021/
+- **Open & Close Car Door in Large Shed.wav** by theneedle.tv. CC0 1.0. https://freesound.org/s/379916/
+- **Rattling drawer box** by draftcraft. CC0 1.0. https://freesound.org/s/434333/
+- **metal bang.mp3** by Link-Boy. CC0 1.0. https://freesound.org/s/414848/
+- **Bump against metal plate 01 170704_1197.wav** by klankbeeld. CC-BY 3.0. https://freesound.org/s/396940/
+- **Bump against metal plate 02 170704_1197.wav** by klankbeeld. CC-BY 3.0. https://freesound.org/s/400832/
+- **Bump against metal plate 03 170704_1197.wav** by klankbeeld. CC-BY 3.0. https://freesound.org/s/403313/
+- **metallic thumps.wav** by eardeer. CC0 1.0. https://freesound.org/s/400866/
+- **Thick mud** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/0491.mp3
+- **Steps in mud** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/0495.mp3
+- **Horse Snort.wav** by black_trillium. CC0 1.0. https://freesound.org/s/397236/
+- **horse snort 2.wav** by ERH. CC-BY 3.0. https://freesound.org/s/32043/
+- **Pig - Grunt 3 - 96kHz.wav** by JarredGibb. CC0 1.0. https://freesound.org/s/233171/
+- **Pig - Multiple Snorts 2 (2 pigs) - 96kHz.wav** by JarredGibb. CC0 1.0. https://freesound.org/s/233183/
+- **Pig - Snort 1 - 96kHz.wav** by JarredGibb. CC0 1.0. https://freesound.org/s/233147/
+- **Water splash, emptying a bucket 7** by wormer2. CC0 1.0. https://freesound.org/s/417786/
+- **Water splash, emptying a bucket 8** by wormer2. CC0 1.0. https://freesound.org/s/417992/
+- **Water_Paddle_med_017.wav** by EpicWizard. CC0 1.0. https://freesound.org/s/316579/
+- **water baltic sea foley water run in fast splashes heavy mono.wav** by Soundholder. CC-BY 3.0. https://freesound.org/s/425873/
+- **water splash 1** by swordofkings128. CC0 1.0. https://freesound.org/s/398038/
+- **Very distant shot.wav** by moosegravy. CC0 1.0. https://freesound.org/s/431828/
+- **Medium distance shotgun 1.wav** by moosegravy. CC0 1.0. https://freesound.org/s/431825/
+- **Rifle shot** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/2853.mp3
+- **Rifle shot, Winchester** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/0397.mp3
+- **Brook** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/0864.mp3
+- **Motorbike ride** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/1285.mp3
+- **Bicycle on a dirt path** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/1283.mp3
+- **Wheel Spin on Gravel.wav** by alexftw123. CC0 1.0. https://freesound.org/s/152657/
+- **Wind in a tree** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/0659.mp3
+- **Wind** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/0595.mp3
+- **Singing Bowl_23042017 03 [RAW]** by cabled_mess. CC0 1.0. https://freesound.org/s/389522/
+- **Nikon D5200 Camera Shutter (with focusing)** by mitkonikov. CC0 1.0. https://freesound.org/s/398412/
+- **Walkie-talkie 1** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/0589.mp3
+- **Walkie-talkie 2** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/0590.mp3
+- **Electric winch** by Joseph Sardin, BigSoundBank. CC0 1.0. https://bigsoundbank.com/UPLOAD/mp3/0708.mp3
+- **XSR700 tickover loop.wav** by richwise. CC0 1.0. https://freesound.org/s/432304/
+- **engine_start.wav** by RichieMcMullen. CC0 1.0. https://freesound.org/s/386800/
+- **Bollywood Groove — menu music** by FreePD archive. CC0 1.0. https://en.freepd.cn
+- **Bonfire — night music** by FreePD archive. CC0 1.0. https://en.freepd.cn
+- **Cornfield Chase — chase music** by FreePD archive. CC0 1.0. https://en.freepd.cn
+
+All were cut, cleaned, levelled and turned into loops. The engine recording was taken apart into single engine cycles and put together again at seven speeds. The spoken lines were made with a speech generator; they are not recordings of people.

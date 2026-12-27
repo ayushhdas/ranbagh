@@ -1,0 +1,496 @@
+{
+ "a_chital3": {
+  "name": "Chital (Axis axis)",
+  "author": "Eduardo Luis Beltrocco",
+  "source": "https://www.inaturalist.org/observations/161654257",
+  "license": "CC-BY 4.0",
+  "get": "https://static.inaturalist.org/sounds/697300.m4a"
+ },
+ "a_eleph2": {
+  "name": "Elephant (Loxodonta africana)",
+  "author": "Tuoichen",
+  "source": "https://www.inaturalist.org/observations/48825579",
+  "license": "CC-BY 4.0",
+  "get": "https://static.inaturalist.org/sounds/103908.mp3"
+ },
+ "a_eleph3": {
+  "name": "Elephant-Grognement.aif",
+  "author": "roubignolle",
+  "source": "https://freesound.org/s/35142/",
+  "license": "CC-BY 3.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/35142.wav"
+ },
+ "a_leop2": {
+  "name": "Leopard's Cough Isolated.wav",
+  "author": "drobiumdesign",
+  "source": "https://freesound.org/s/346402/",
+  "license": "CC-BY 3.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/346402.wav"
+ },
+ "a_muntjac": {
+  "name": "Barking deer (Muntiacus vaginalis)",
+  "author": "P Jeganathan",
+  "source": "https://www.inaturalist.org/observations/198816026",
+  "license": "CC-BY 4.0",
+  "get": "https://static.inaturalist.org/sounds/892734.wav"
+ },
+ "a_muntjac2": {
+  "name": "Barking deer (Muntiacus vaginalis)",
+  "author": "Arbor Chetia",
+  "source": "https://www.inaturalist.org/observations/292336419",
+  "license": "CC-BY 4.0",
+  "get": "https://static.inaturalist.org/sounds/1539731.wav"
+ },
+ "a_pea4": {
+  "name": "20080728.peacock.wav",
+  "author": "dobroide",
+  "source": "https://freesound.org/s/59186/",
+  "license": "CC-BY 3.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/59186.wav"
+ },
+ "a_pea5": {
+  "name": "Pavo real 01.wav",
+  "author": "FestaCienciaTecnologia",
+  "source": "https://freesound.org/s/195942/",
+  "license": "CC-BY 3.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/195942.wav"
+ },
+ "a_sambar1": {
+  "name": "Sambar deer (Rusa unicolor)",
+  "author": "an iNaturalist observer",
+  "source": "https://www.inaturalist.org/observations/97041471",
+  "license": "CC0 1.0",
+  "get": "https://static.inaturalist.org/sounds/312496.wav"
+ },
+ "a_tiger": {
+  "name": "tiger roards at zoo - edit.wav",
+  "author": "jeremywen",
+  "source": "https://freesound.org/s/347258/",
+  "license": "CC-BY 3.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/347258.wav"
+ },
+ "a_tiger2": {
+  "name": "Angry tiger",
+  "author": "schots (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:439280_schots_angry-tiger.wav",
+  "license": "CC0 1.0",
+  "get": "https://commons.wikimedia.org/wiki/Special:FilePath/439280%20schots%20angry-tiger.wav"
+ },
+ "a_trumpet": {
+  "name": "Elephant voice, trumpeting",
+  "author": "Info-farmer (Wikimedia Commons)",
+  "source": "https://commons.wikimedia.org/wiki/File:Elephant_voice_-_trumpeting.ogg",
+  "license": "CC0 1.0",
+  "get": "https://commons.wikimedia.org/wiki/Special:FilePath/Elephant%20voice%20-%20trumpeting.ogg"
+ },
+ "c_int80": {
+  "name": "Inside a car at 80 km/h",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/3098.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/3098.mp3"
+ },
+ "d_barbet2": {
+  "name": "Barbet (Psilopogon zeylanicus)",
+  "author": "Jonathan Henshaw",
+  "source": "https://www.inaturalist.org/observations/244101873",
+  "license": "CC-BY 4.0",
+  "get": "https://static.inaturalist.org/sounds/1211598.wav"
+ },
+ "d_coucal": {
+  "name": "Forest in Kerala (Centropus sinensis)",
+  "author": "Ashwin A",
+  "source": "https://www.inaturalist.org/observations/262232614",
+  "license": "CC-BY 4.0",
+  "get": "https://static.inaturalist.org/sounds/1310075.wav"
+ },
+ "d_franc": {
+  "name": "Grey francolin (Ortygornis pondicerianus)",
+  "author": "Hopeland",
+  "source": "https://www.inaturalist.org/observations/94394949",
+  "license": "CC-BY 4.0",
+  "get": "https://static.inaturalist.org/sounds/304030.wav"
+ },
+ "d_hawk": {
+  "name": "Common hawk-cuckoo (Hierococcyx varius)",
+  "author": "Riyan Konkath",
+  "source": "https://www.inaturalist.org/observations/374012875",
+  "license": "CC-BY 4.0",
+  "get": "https://static.inaturalist.org/sounds/2035161.m4a"
+ },
+ "d_hornb": {
+  "name": "Hornbill (Ocyceros birostris)",
+  "author": "Jono",
+  "source": "https://www.inaturalist.org/observations/246099748",
+  "license": "CC-BY 4.0",
+  "get": "https://static.inaturalist.org/sounds/1224045.wav"
+ },
+ "d_jfowl": {
+  "name": "Junglefowl (Gallus gallus)",
+  "author": "an iNaturalist observer",
+  "source": "https://www.inaturalist.org/observations/261891862",
+  "license": "CC0 1.0",
+  "get": "https://static.inaturalist.org/sounds/1308345.mp3"
+ },
+ "d_koel2": {
+  "name": "Asian koel (Eudynamys scolopaceus)",
+  "author": "Ana Ka'ahanui",
+  "source": "https://www.inaturalist.org/observations/191528570",
+  "license": "CC-BY 4.0",
+  "get": "https://static.inaturalist.org/sounds/847943.m4a"
+ },
+ "d_lapwing2": {
+  "name": "Red-wattled lapwing (Vanellus indicus)",
+  "author": "an iNaturalist observer",
+  "source": "https://www.inaturalist.org/observations/305796962",
+  "license": "CC0 1.0",
+  "get": "https://static.inaturalist.org/sounds/1602046.wav"
+ },
+ "g_mis1": {
+  "name": "Leaves, branches and grass 1",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/1811.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/1811.mp3"
+ },
+ "g_mis2": {
+  "name": "Leaves, branches and grass 2",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/1812.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/1812.mp3"
+ },
+ "g_mis3": {
+  "name": "Leaves, branches and grass 3",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/1813.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/1813.mp3"
+ },
+ "g_mis4": {
+  "name": "Leaves, branches and grass 4",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/1814.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/1814.mp3"
+ },
+ "g_mis5": {
+  "name": "Leaves, branches and grass 5",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/1815.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/1815.mp3"
+ },
+ "g_mis6": {
+  "name": "Leaves, branches and grass 6",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/1816.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/1816.mp3"
+ },
+ "g_twigs": {
+  "name": "Dry twigs",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/1301.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/1301.mp3"
+ },
+ "golf": {
+  "name": "Volkswagen Golf II 1.6 Diesel Exterior Engine Multiple Gas Pressing Mono.wav",
+  "author": "Soundholder",
+  "source": "https://freesound.org/s/425860/",
+  "license": "CC-BY 3.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/425860.wav"
+ },
+ "h_old2": {
+  "name": "Old car horn",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/0255.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/0255.mp3"
+ },
+ "k_bodydoor": {
+  "name": "Car Door Open and Close 01.wav",
+  "author": "DCPoke",
+  "source": "https://freesound.org/s/387983/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/387983.wav"
+ },
+ "k_crash": {
+  "name": "Car Accident with Squeal and Crash",
+  "author": "HoBoTrails",
+  "source": "https://freesound.org/s/426021/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/426021.wav"
+ },
+ "k_door": {
+  "name": "Open & Close Car Door in Large Shed.wav",
+  "author": "theneedle.tv",
+  "source": "https://freesound.org/s/379916/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/379916.wav"
+ },
+ "k_drawer": {
+  "name": "Rattling drawer box",
+  "author": "draftcraft",
+  "source": "https://freesound.org/s/434333/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/434333.wav"
+ },
+ "k_metalbang": {
+  "name": "metal bang.mp3",
+  "author": "Link-Boy",
+  "source": "https://freesound.org/s/414848/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/414848.wav"
+ },
+ "k_plate1": {
+  "name": "Bump against metal plate 01 170704_1197.wav",
+  "author": "klankbeeld",
+  "source": "https://freesound.org/s/396940/",
+  "license": "CC-BY 3.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/396940.wav"
+ },
+ "k_plate2": {
+  "name": "Bump against metal plate 02 170704_1197.wav",
+  "author": "klankbeeld",
+  "source": "https://freesound.org/s/400832/",
+  "license": "CC-BY 3.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/400832.wav"
+ },
+ "k_plate3": {
+  "name": "Bump against metal plate 03 170704_1197.wav",
+  "author": "klankbeeld",
+  "source": "https://freesound.org/s/403313/",
+  "license": "CC-BY 3.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/403313.wav"
+ },
+ "k_thumps": {
+  "name": "metallic thumps.wav",
+  "author": "eardeer",
+  "source": "https://freesound.org/s/400866/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/400866.wav"
+ },
+ "m_broth": {
+  "name": "Thick mud",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/0491.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/0491.mp3"
+ },
+ "m_steps": {
+  "name": "Steps in mud",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/0495.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/0495.mp3"
+ },
+ "n_hsnort": {
+  "name": "Horse Snort.wav",
+  "author": "black_trillium",
+  "source": "https://freesound.org/s/397236/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/397236.wav"
+ },
+ "n_hsnort2": {
+  "name": "horse snort 2.wav",
+  "author": "ERH",
+  "source": "https://freesound.org/s/32043/",
+  "license": "CC-BY 3.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/32043.wav"
+ },
+ "n_piggr": {
+  "name": "Pig - Grunt 3 - 96kHz.wav",
+  "author": "JarredGibb",
+  "source": "https://freesound.org/s/233171/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/233171.wav"
+ },
+ "n_pigs": {
+  "name": "Pig - Multiple Snorts 2 (2 pigs) - 96kHz.wav",
+  "author": "JarredGibb",
+  "source": "https://freesound.org/s/233183/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/233183.wav"
+ },
+ "n_pigsn": {
+  "name": "Pig - Snort 1 - 96kHz.wav",
+  "author": "JarredGibb",
+  "source": "https://freesound.org/s/233147/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/233147.wav"
+ },
+ "p_bucket7": {
+  "name": "Water splash, emptying a bucket 7",
+  "author": "wormer2",
+  "source": "https://freesound.org/s/417786/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/417786.wav"
+ },
+ "p_bucket8": {
+  "name": "Water splash, emptying a bucket 8",
+  "author": "wormer2",
+  "source": "https://freesound.org/s/417992/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/417992.wav"
+ },
+ "p_paddle": {
+  "name": "Water_Paddle_med_017.wav",
+  "author": "EpicWizard",
+  "source": "https://freesound.org/s/316579/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/316579.wav"
+ },
+ "p_run": {
+  "name": "water baltic sea foley water run in fast splashes heavy mono.wav",
+  "author": "Soundholder",
+  "source": "https://freesound.org/s/425873/",
+  "license": "CC-BY 3.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/425873.wav"
+ },
+ "p_splash1": {
+  "name": "water splash 1",
+  "author": "swordofkings128",
+  "source": "https://freesound.org/s/398038/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/398038.wav"
+ },
+ "r_far": {
+  "name": "Very distant shot.wav",
+  "author": "moosegravy",
+  "source": "https://freesound.org/s/431828/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/431828.wav"
+ },
+ "r_mid": {
+  "name": "Medium distance shotgun 1.wav",
+  "author": "moosegravy",
+  "source": "https://freesound.org/s/431825/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/431825.wav"
+ },
+ "r_rifle1": {
+  "name": "Rifle shot",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/2853.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/2853.mp3"
+ },
+ "r_win": {
+  "name": "Rifle shot, Winchester",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/0397.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/0397.mp3"
+ },
+ "s_brook": {
+  "name": "Brook",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/0864.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/0864.mp3"
+ },
+ "t_bike2": {
+  "name": "Motorbike ride",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/1285.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/1285.mp3"
+ },
+ "t_path": {
+  "name": "Bicycle on a dirt path",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/1283.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/1283.mp3"
+ },
+ "t_spin": {
+  "name": "Wheel Spin on Gravel.wav",
+  "author": "alexftw123",
+  "source": "https://freesound.org/s/152657/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/152657.wav"
+ },
+ "w_tree": {
+  "name": "Wind in a tree",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/0659.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/0659.mp3"
+ },
+ "w_wind": {
+  "name": "Wind",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/0595.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/0595.mp3"
+ },
+ "x_bowl2": {
+  "name": "Singing Bowl_23042017 03 [RAW]",
+  "author": "cabled_mess",
+  "source": "https://freesound.org/s/389522/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/389522.wav"
+ },
+ "x_shutter": {
+  "name": "Nikon D5200 Camera Shutter (with focusing)",
+  "author": "mitkonikov",
+  "source": "https://freesound.org/s/398412/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/398412.wav"
+ },
+ "x_walkie": {
+  "name": "Walkie-talkie 1",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/0589.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/0589.mp3"
+ },
+ "x_walkie2": {
+  "name": "Walkie-talkie 2",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/0590.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/0590.mp3"
+ },
+ "x_winch": {
+  "name": "Electric winch",
+  "author": "Joseph Sardin, BigSoundBank",
+  "source": "https://bigsoundbank.com/UPLOAD/mp3/0708.mp3",
+  "license": "CC0 1.0",
+  "get": "https://bigsoundbank.com/UPLOAD/mp3/0708.mp3"
+ },
+ "x_xsr": {
+  "name": "XSR700 tickover loop.wav",
+  "author": "richwise",
+  "source": "https://freesound.org/s/432304/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/432304.wav"
+ },
+ "rm_start": {
+  "name": "engine_start.wav",
+  "author": "RichieMcMullen",
+  "source": "https://freesound.org/s/386800/",
+  "license": "CC0 1.0",
+  "get": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/386800.wav"
+ },
+ "mus_menu": {
+  "name": "Bollywood Groove — menu music",
+  "author": "FreePD archive",
+  "source": "https://en.freepd.cn",
+  "license": "CC0 1.0"
+ },
+ "mus_night": {
+  "name": "Bonfire — night music",
+  "author": "FreePD archive",
+  "source": "https://en.freepd.cn",
+  "license": "CC0 1.0"
+ },
+ "mus_chase": {
+  "name": "Cornfield Chase — chase music",
+  "author": "FreePD archive",
+  "source": "https://en.freepd.cn",
+  "license": "CC0 1.0"
+ }
+}

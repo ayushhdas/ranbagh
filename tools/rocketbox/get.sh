@@ -1,0 +1,1 @@
+f="$1"; o="$2"; mkdir -p "$(dirname "$o")"; [ -s "$o" ] || curl -s -f -m 200 --retry 3 -L -o "$o" "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/$(python3 -c "import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))" "$f")" || echo FAIL "$f"

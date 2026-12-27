@@ -1,0 +1,18 @@
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/index.html
+  Cache-Control: no-cache
+
+/s/*
+  Cache-Control: public, max-age=31536000, immutable
+/g/*
+  Cache-Control: public, max-age=31536000, immutable
+/m/*
+  Cache-Control: public, max-age=31536000, immutable
+/t/*
+  Cache-Control: public, max-age=31536000, immutable
+/w/*
+  Cache-Control: public, max-age=31536000, immutable
+/c/*
+  Cache-Control: public, max-age=31536000, immutable

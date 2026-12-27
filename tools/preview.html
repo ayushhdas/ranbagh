@@ -1,0 +1,14 @@
+<!doctype html><body style="margin:0"><script type="importmap">{"imports":{"three":"/nm/three/build/three.module.js","three/addons/":"/nm/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three'; import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js'; import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js'; import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true}); document.body.appendChild(R.domElement); R.toneMapping=THREE.ACESFilmicToneMapping;
+const pm=new THREE.PMREMGenerator(R); const env=pm.fromScene(new RoomEnvironment(),0.04).texture; const cache={};
+window.shot=async(url,o={})=>{ R.setSize(o.w||360,o.h||270); const S=new THREE.Scene(); S.environment=env; S.background=new THREE.Color(o.bg??0x9aa4ad); const sun=new THREE.DirectionalLight(0xfff0dd,2.5); sun.position.set(3,6,4); S.add(sun);
+ const L=new GLTFLoader(); L.setMeshoptDecoder(MeshoptDecoder); const g=cache[url]??=await L.loadAsync(url); const m=g.scene; 
+ m.traverse(n=>{ n.visible=!(o.hide&&o.hide.some(h=>n.name.includes(h))); });
+ if(o.fix) m.traverse(n=>{ if(n.isMesh){ n.material.alphaTest=.4; n.material.transparent=false; n.material.side=2; }});
+ S.add(m); if(o.clip!==undefined&&g.animations[o.clip]){const mx=new THREE.AnimationMixer(m);mx.clipAction(g.animations[o.clip]).play();mx.update((o.time??.3)*g.animations[o.clip].duration);} m.updateMatrixWorld(true); m.traverse(n=>{if(n.isSkinnedMesh){n.frustumCulled=false;n.computeBoundingBox();}}); const b=new THREE.Box3().setFromObject(m); const c=b.getCenter(new THREE.Vector3()), s=b.getSize(new THREE.Vector3()); const rad=s.length()/2;
+ const cam=new THREE.PerspectiveCamera(o.fov||30,R.domElement.width/R.domElement.height,rad*.001,rad*20);
+ if(o.eye){ cam.position.fromArray(o.eye); cam.lookAt(...o.at);} else { const az=o.az??.7, el=o.el??.35; const d=rad/Math.sin((o.fov||30)*Math.PI/360)*(o.zoom||1); cam.position.set(c.x+d*Math.cos(el)*Math.cos(az),c.y+d*Math.sin(el),c.z+d*Math.cos(el)*Math.sin(az)); cam.lookAt(c);} 
+ R.render(S,cam); S.remove(m); return {url:R.domElement.toDataURL('image/jpeg',.9),size:s.toArray().map(v=>+v.toFixed(2)),min:b.min.toArray().map(v=>+v.toFixed(2)),tris:R.info.render.triangles}; };
+window.info=async url=>{const L=new GLTFLoader();L.setMeshoptDecoder(MeshoptDecoder);const g=await L.loadAsync(url);const r=[];g.scene.traverse(n=>{if(n.isMesh)r.push([n.name,n.type,n.geometry.attributes.position.count,n.geometry.index?.count/3,n.material.name,n.material.map?.image?.width,!!n.material.normalMap,n.skeleton?.bones.length]);});return{m:r,a:g.animations.map(a=>[a.name,+a.duration.toFixed(2),a.tracks.length])}};window.ready=true;</script>
